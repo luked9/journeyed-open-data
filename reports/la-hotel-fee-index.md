@@ -1,17 +1,17 @@
 # LA Hotel Fee Index, November 2026: median stated self-parking charge is $30 a night
 
-The Journeyed LA Hotel Fee Index. Published 2026-10-14. Data checked 2026-11-27.
+The Journeyed LA Hotel Fee Index. Published 2026-10-14. Data checked 2026-11-29.
 
-A monthly index of the fees hotels in the Los Angeles area state on their own websites. November 2026 edition: 219 hotels state a self-parking price and 156 (71%) say it is free, with a median charge of $30 a night where one is charged. 25 hotels state a resort or destination fee amount, median $40 a night. 48 state a pet fee, median $100.
+A monthly index of the fees hotels in the Los Angeles area state on their own websites. November 2026 edition: 217 hotels state a self-parking price and 155 (71%) say it is free, with a median charge of $30 a night where one is charged. 25 hotels state a resort or destination fee amount, median $40 a night. 48 state a pet fee, median $100.
 
-Sample: 285 hotels that state at least one fee, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
+Sample: 283 hotels that state at least one fee, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
 
-Edition: November 2026 (data checked through November 27, 2026). Next edition: first business Tuesday of December 2026.
+Edition: November 2026 (data checked through November 29, 2026). Next edition: first business Tuesday of December 2026.
 
 ## Headline numbers
 
 - **$30** median stated self-parking charge per night, where one is charged (53 hotels stating a charge, from $10 to $79)
-- **71%** of hotels that state a self-parking price say it is free (156 of 219 hotels stating a self-parking price)
+- **71%** of hotels that state a self-parking price say it is free (155 of 217 hotels stating a self-parking price)
 - **$40** median stated resort or destination fee per night (25 hotels stating an amount, from $3 to $125)
 - **7%** of hotel websites read state a resort fee policy, or that there is none (31 of 458 hotel websites with a detail read)
 - **$100** median stated pet fee (48 hotels stating a fee, from $25 to $350)
@@ -19,8 +19,8 @@ Edition: November 2026 (data checked through November 27, 2026). Next edition: f
 
 ## Key findings
 
-- 285 hotels in the Los Angeles area state at least one fee in this index on their own website, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
-- Self-parking: 219 hotels state a price, 156 (71%) say it is free, and the 53 that state a charge have a median of $30 a night, the middle half from $21 to $40, range $10 to $79.
+- 283 hotels in the Los Angeles area state at least one fee in this index on their own website, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
+- Self-parking: 217 hotels state a price, 155 (71%) say it is free, and the 53 that state a charge have a median of $30 a night, the middle half from $21 to $40, range $10 to $79.
 - Valet: 33 hotels state a charge, median $60 a night, range $25 to $79.
 - Resort, destination or amenity fee: 31 hotels state a policy, 6 say there is none, and the 25 that state an amount have a median of $40 a night, range $3 to $125.
 - Pet fee: 48 hotels state an amount, median $100, range $25 to $350.
@@ -38,7 +38,7 @@ The FTC's Rule on Unfair or Deceptive Fees took effect on May 12, 2025 and requi
 
 | Fee | Hotels stating a policy | Say it is free or none | State an amount | Median | Range |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Self-parking, per night | 219 | 156 say free | 53 | $30 | $10 to $79 |
+| Self-parking, per night | 217 | 155 say free | 53 | $30 | $10 to $79 |
 | Valet parking, per night | 33 | 0 say free | 33 | $60 | $25 to $79 |
 | Resort, destination or amenity fee, per night | 31 | 6 say none | 25 | $40 | $3 to $125 |
 | Pet fee, per stay or per night as stated | 48 | 0 say none | 48 | $100 | $25 to $350 |
@@ -111,7 +111,7 @@ How medians are taken: one value per hotel, the latest the crawler read, with "f
 
 Editions: the index is published monthly, on the first business Tuesday, from the facts checked through the date shown. Each edition's rows are kept in the CSV under its edition column, so this URL accumulates the series.
 
-Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 3, 2026 and November 27, 2026. Nothing comes from booking sites, review sites or guest reports.
+Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 3, 2026 and November 29, 2026. Nothing comes from booking sites, review sites or guest reports.
 
 The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,228 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
@@ -134,7 +134,7 @@ Contact: hello@journeyed.org
 
 ---
 
-Last checked: 2026-11-27
+Last checked: 2026-11-29
 
 Canonical: https://journeyed.org/reports/la-hotel-fee-index/
 
