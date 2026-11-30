@@ -1,6 +1,6 @@
 # The median stated resort fee at LA hotels is $40 a day
 
-Resort and Destination Fees at LA Hotels. Published 2026-10-03. Data checked 2026-11-29.
+Resort and Destination Fees at LA Hotels. Published 2026-10-03. Data checked November 2026.
 
 31 hotels in the Los Angeles area state on their own website whether they charge a resort, destination or amenity fee. 25 state a daily amount, from $3 to $125, and 6 say they charge none.
 
@@ -90,16 +90,18 @@ Video summary: https://www.youtube.com/watch?v=tWwIHHQ2mm0
 
 ## Cite this report
 
-Journeyed, "Resort and Destination Fees at LA Hotels", data checked November 29, 2026, https://journeyed.org/reports/la-hotel-resort-fees/
+Journeyed, "Resort and Destination Fees at LA Hotels", data checked November 2026, https://journeyed.org/reports/la-hotel-resort-fees/
 
 The data is free to reuse under CC BY 4.0 with a credit and a link to this page.
+
+Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 - Download the data (CSV): https://journeyed.org/reports/la-hotel-resort-fees.csv
 - JSON: https://journeyed.org/reports/la-hotel-resort-fees.json
 
 ## How we got these numbers
 
-Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 3, 2026 and November 29, 2026. Nothing comes from booking sites, review sites or guest reports.
+Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and November 2026. Nothing comes from booking sites, review sites or guest reports.
 
 The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,228 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
@@ -115,14 +117,14 @@ Methodology: https://journeyed.org/methodology/
 
 ## Other sources
 
-- [California Department of Justice: SB 478, hidden fees](https://oag.ca.gov/hiddenfees), checked 2026-10-03
-- [Federal Trade Commission press release](https://www.ftc.gov/news-events/news/press-releases/2025/05/ftc-rule-unfair-or-deceptive-fees-take-effect-may-12-2025), checked 2026-10-03
+- [California Department of Justice: SB 478, hidden fees](https://oag.ca.gov/hiddenfees), checked October 2026
+- [Federal Trade Commission press release](https://www.ftc.gov/news-events/news/press-releases/2025/05/ftc-rule-unfair-or-deceptive-fees-take-effect-may-12-2025), checked October 2026
 
 Contact: hello@journeyed.org
 
 ---
 
-Last checked: 2026-11-29
+Last checked: November 2026
 
 Canonical: https://journeyed.org/reports/la-hotel-resort-fees/
 
