@@ -1,39 +1,39 @@
 # The usual LA hotel day: check in at 3 PM, check out by 11 AM
 
-Check-in and Check-out Times at LA Hotels. Published 2026-10-03. Data checked November 2026.
+Check-in and Check-out Times at LA Hotels. Published 2026-10-03. Data checked December 2026.
 
-Of 228 hotels in the Los Angeles area that state a check-in time on their own website, 55% say 3 PM, and 27% make guests wait until 4 PM or later.
+Of 227 hotels in the Los Angeles area that state a check-in time on their own website, 56% say 3 PM, and 27% make guests wait until 4 PM or later.
 
-Sample: 228 hotels that state a check-in time, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
+Sample: 227 hotels that state a check-in time, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
 
 ## Headline numbers
 
-- **3 PM** most common check-in time (126 of 228 hotels stating one (55%))
-- **11 AM** most common check-out time (192 of 235 hotels stating one (82%))
-- **27%** check in at 4 PM or later (61 of 228 hotels stating a check-in time)
+- **3 PM** most common check-in time (126 of 227 hotels stating one (56%))
+- **11 AM** most common check-out time (191 of 235 hotels stating one (81%))
+- **27%** check in at 4 PM or later (61 of 227 hotels stating a check-in time)
 - **14%** let guests stay until noon or later (32 of 235 hotels stating a check-out time)
 
 ## Key findings
 
-- Of the 228 hotels that state a check-in time, 126 (55%) say 3 PM.
+- Of the 227 hotels that state a check-in time, 126 (56%) say 3 PM.
 - 61 (27%) start check-in at 4 PM or later.
-- Of the 235 hotels that state a check-out time, 192 (82%) say 11 AM.
+- Of the 235 hotels that state a check-out time, 191 (81%) say 11 AM.
 - 32 (14%) give guests until noon or later.
 - 41 hotels state a minimum age to check in: 23 say 18 and 18 say 21 or older.
 
 ## What time is check-in at LA hotels?
 
-Of the 458 hotel websites we have read at least one detail from, 228 (50%) state a check-in time.
+Of the 458 hotel websites we have read at least one detail from, 227 (50%) state a check-in time.
 
 **Stated check-in times**
 
 | Time | Hotels | Share |
 | --- | ---: | ---: |
-| 12 PM | 2 | 1% |
+| 12 PM | 1 | 0% |
 | 1 PM | 6 | 3% |
-| 1:30 PM | 2 | 1% |
-| 2 PM | 30 | 13% |
-| 3 PM | 126 | 55% |
+| 1:30 PM | 1 | 0% |
+| 2 PM | 31 | 14% |
+| 3 PM | 126 | 56% |
 | 3:30 PM | 1 | 0% |
 | 4 PM | 60 | 26% |
 | 5 PM | 1 | 0% |
@@ -47,8 +47,8 @@ Of the 458 hotel websites we have read at least one detail from, 235 (51%) state
 | Time | Hotels | Share |
 | --- | ---: | ---: |
 | 10 AM | 7 | 3% |
-| 10:30 AM | 1 | 0% |
-| 11 AM | 192 | 82% |
+| 10:30 AM | 2 | 1% |
+| 11 AM | 191 | 81% |
 | 11:30 AM | 3 | 1% |
 | 12 PM | 32 | 14% |
 
@@ -64,7 +64,7 @@ Video summary: https://www.youtube.com/watch?v=JX2W2QCuQYI
 
 ## Cite this report
 
-Journeyed, "Check-in and Check-out Times at LA Hotels", data checked November 2026, https://journeyed.org/reports/la-hotel-check-in-and-check-out-times/
+Journeyed, "Check-in and Check-out Times at LA Hotels", data checked December 2026, https://journeyed.org/reports/la-hotel-check-in-and-check-out-times/
 
 The data is free to reuse under CC BY 4.0 with a credit and a link to this page.
 
@@ -75,7 +75,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 ## How we got these numbers
 
-Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and November 2026. Nothing comes from booking sites, review sites or guest reports.
+Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
 The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,228 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
@@ -93,7 +93,7 @@ Contact: hello@journeyed.org
 
 ---
 
-Last checked: November 2026
+Last checked: December 2026
 
 Canonical: https://journeyed.org/reports/la-hotel-check-in-and-check-out-times/
 

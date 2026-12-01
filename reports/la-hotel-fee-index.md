@@ -1,12 +1,12 @@
-# LA Hotel Fee Index, November 2026: median stated self-parking charge is $30 a night
+# LA Hotel Fee Index, December 2026: median stated self-parking charge is $30 a night
 
-The Journeyed LA Hotel Fee Index. Published 2026-10-14. Data checked November 2026.
+The Journeyed LA Hotel Fee Index. Published 2026-10-14. Data checked December 2026.
 
-A monthly index of the fees hotels in the Los Angeles area state on their own websites. November 2026 edition: 217 hotels state a self-parking price and 155 (71%) say it is free, with a median charge of $30 a night where one is charged. 25 hotels state a resort or destination fee amount, median $40 a night. 48 state a pet fee, median $100.
+A monthly index of the fees hotels in the Los Angeles area state on their own websites. December 2026 edition: 217 hotels state a self-parking price and 155 (71%) say it is free, with a median charge of $30 a night where one is charged. 25 hotels state a resort or destination fee amount, median $40 a night. 48 state a pet fee, median $100.
 
 Sample: 283 hotels that state at least one fee, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
 
-Edition: November 2026 (data checked through November 2026). Next edition: first business Tuesday of December 2026.
+Edition: December 2026 (data checked through December 2026). Next edition: first business Tuesday of January 2027.
 
 ## Headline numbers
 
@@ -34,7 +34,7 @@ California's SB 478 took effect on July 1, 2024 and makes it unlawful to adverti
 
 The FTC's Rule on Unfair or Deceptive Fees took effect on May 12, 2025 and requires short-term lodging prices to be advertised with mandatory fees included.
 
-**Stated fees at hotels in the Los Angeles area, November 2026 edition**
+**Stated fees at hotels in the Los Angeles area, December 2026 edition**
 
 | Fee | Hotels stating a policy | Say it is free or none | State an amount | Median | Range |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -86,13 +86,13 @@ Only values a person re-read on the hotel’s own page are named here.
 
 ## What changed since the last edition?
 
-Edition 2. The CSV holds every edition's rows under its edition column, so any figure above can be recomputed for an earlier month from the same file.
+Edition 3. The CSV holds every edition's rows under its edition column, so any figure above can be recomputed for an earlier month from the same file.
 
 Also asked as: What is the average hotel parking fee in Los Angeles? · How much are resort fees at Los Angeles hotels? · What fees do Los Angeles hotels charge? · How much is a hotel pet fee in Los Angeles? · Los Angeles hotel fee index
 
 ## Cite this report
 
-How to cite: Source: Journeyed LA Hotel Fee Index, November 2026, journeyed.org/reports/la-hotel-fee-index/ (CC BY 4.0)
+How to cite: Source: Journeyed LA Hotel Fee Index, December 2026, journeyed.org/reports/la-hotel-fee-index/ (CC BY 4.0)
 
 The data is free to reuse under CC BY 4.0 with a credit and a link to this page.
 
@@ -111,7 +111,7 @@ How medians are taken: one value per hotel, the latest the crawler read, with "f
 
 Editions: the index is published monthly, on the first business Tuesday, from the facts checked through the date shown. Each edition's rows are kept in the CSV under its edition column, so this URL accumulates the series.
 
-Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and November 2026. Nothing comes from booking sites, review sites or guest reports.
+Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
 The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,228 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
@@ -134,7 +134,7 @@ Contact: hello@journeyed.org
 
 ---
 
-Last checked: November 2026
+Last checked: December 2026
 
 Canonical: https://journeyed.org/reports/la-hotel-fee-index/
 
