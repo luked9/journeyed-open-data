@@ -15,7 +15,7 @@ Sample: 458 hotel websites with a detail read, out of 2,608 hotels in the market
 
 ## Key findings
 
-- Of 2,608 hotels in the Los Angeles area, 2,228 list their own website and 380 list none.
+- Of 2,608 hotels in the Los Angeles area, 2,225 list their own website and 383 list none.
 - We have read at least one detail about the stay from 458 hotel websites. The figures below are shares of those 458, not of every hotel website: sites where our crawler found no detail at all are not counted, so the true shares are lower.
 - Most often stated: free Wi-Fi or a Wi-Fi fee (77%), whether there is parking (64%), what parking costs (52%).
 - Least often stated: electric vehicle charging (9%), resort fee, or that there is none (7%), airport shuttle (4%).
@@ -95,7 +95,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,228 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,225 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 
