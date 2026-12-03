@@ -1,6 +1,6 @@
 # Answers about Los Angeles hotels
 
-401 questions people ask about where to stay in Los Angeles, each with the short answer from Journeyed as of 2026-12-02. Each link opens the full ranking, with the fact behind every hotel, its source and the date it was checked. Canonical index: https://journeyed.org/answers.json
+401 questions people ask about where to stay in Los Angeles, each with the short answer from Journeyed as of 2026-12-03. Each link opens the full ranking, with the fact behind every hotel, its source and the date it was checked. Canonical index: https://journeyed.org/answers.json
 
 ## Los Angeles International Airport
 
@@ -634,7 +634,7 @@
 - [Hotels in Hawthorne, CA, near SoFi Stadium, SpaceX and LAX](https://journeyed.org/guides/hotels-in-hawthorne-ca/)
 - [Hotels in Redondo Beach, CA, and how far each one is from the pier](https://journeyed.org/guides/hotels-in-redondo-beach-ca/)
 - [Hotels in Manhattan Beach, CA, and how far each one is from the pier](https://journeyed.org/guides/hotels-in-manhattan-beach-ca/)
-- [Hotels near SoFi Stadium for a Rams or Chargers game](https://journeyed.org/guides/sofi-stadium-hotels-rams-chargers/)
+- [Hotels near SoFi Stadium for a game, a concert or Super Bowl LXI](https://journeyed.org/guides/sofi-stadium-hotels-rams-chargers/)
 - [Hotels near Crypto.com Arena for a Lakers or Kings game](https://journeyed.org/guides/crypto-com-arena-hotels-lakers-kings/)
 - [Hotels near Dodger Stadium for a Dodgers game](https://journeyed.org/guides/dodger-stadium-hotels/)
 - [Hotels near the Hollywood Bowl for a summer concert](https://journeyed.org/guides/hollywood-bowl-hotels/)
@@ -642,7 +642,7 @@
 - [Hotels near the Rose Bowl for a UCLA game or the Rose Bowl Game](https://journeyed.org/guides/rose-bowl-hotels/)
 - [Hotels near Disneyland for a theme park trip](https://journeyed.org/guides/disneyland-hotels/)
 - [Hotels near Universal Studios Hollywood](https://journeyed.org/guides/universal-studios-hollywood-hotels/)
-- [Hotels near Intuit Dome for a Clippers game](https://journeyed.org/guides/intuit-dome-hotels-clippers/)
+- [Hotels near Intuit Dome for a Clippers game or a concert](https://journeyed.org/guides/intuit-dome-hotels-clippers/)
 - [Hotels near the Kia Forum for a concert](https://journeyed.org/guides/kia-forum-hotels/)
 - [Hotels near Honda Center for a Ducks game or a concert](https://journeyed.org/guides/honda-center-hotels-ducks/)
 - [Hotels near Angel Stadium for an Angels game](https://journeyed.org/guides/angel-stadium-hotels/)
