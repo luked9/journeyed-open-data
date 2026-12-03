@@ -4,7 +4,7 @@ The Journeyed LA Hotel Fee Index. Published 2026-10-14. Data checked December 20
 
 A monthly index of the fees hotels in the Los Angeles area state on their own websites. December 2026 edition: 217 hotels state a self-parking price and 155 (71%) say it is free, with a median charge of $30 a night where one is charged. 25 hotels state a resort or destination fee amount, median $40 a night. 48 state a pet fee, median $100.
 
-Sample: 283 hotels that state at least one fee, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
+Sample: 282 hotels that state at least one fee, out of 457 hotel websites with a detail read and 2,602 hotels in the market.
 
 Edition: December 2026 (data checked through December 2026). Next edition: first business Tuesday of January 2027.
 
@@ -13,13 +13,13 @@ Edition: December 2026 (data checked through December 2026). Next edition: first
 - **$30** median stated self-parking charge per night, where one is charged (53 hotels stating a charge, from $10 to $79)
 - **71%** of hotels that state a self-parking price say it is free (155 of 217 hotels stating a self-parking price)
 - **$40** median stated resort or destination fee per night (25 hotels stating an amount, from $3 to $125)
-- **7%** of hotel websites read state a resort fee policy, or that there is none (31 of 458 hotel websites with a detail read)
+- **7%** of hotel websites read state a resort fee policy, or that there is none (31 of 457 hotel websites with a detail read)
 - **$100** median stated pet fee (48 hotels stating a fee, from $25 to $350)
 - **$60** median stated valet charge per night (33 hotels stating a charge, from $25 to $79)
 
 ## Key findings
 
-- 283 hotels in the Los Angeles area state at least one fee in this index on their own website, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
+- 282 hotels in the Los Angeles area state at least one fee in this index on their own website, out of 457 hotel websites with a detail read and 2,602 hotels in the market.
 - Self-parking: 217 hotels state a price, 155 (71%) say it is free, and the 53 that state a charge have a median of $30 a night, the middle half from $21 to $40, range $10 to $79.
 - Valet: 33 hotels state a charge, median $60 a night, range $25 to $79.
 - Resort, destination or amenity fee: 31 hotels state a policy, 6 say there is none, and the 25 that state an amount have a median of $40 a night, range $3 to $125.
@@ -42,7 +42,7 @@ The FTC's Rule on Unfair or Deceptive Fees took effect on May 12, 2025 and requi
 | Valet parking, per night | 33 | 0 say free | 33 | $60 | $25 to $79 |
 | Resort, destination or amenity fee, per night | 31 | 6 say none | 25 | $40 | $3 to $125 |
 | Pet fee, per stay or per night as stated | 48 | 0 say none | 48 | $100 | $25 to $350 |
-| Smoking in a room | 38 | 0 say none | 38 | $250 | $100 to $2000 |
+| Smoking in a room | 37 | 0 say none | 37 | $250 | $100 to $2000 |
 | Security deposit or card hold | 40 | 0 say none | 40 | $100 | $50 to $500 |
 | Early check-in | 11 | 2 say free | 9 | $50 | $20 to $99 |
 | Late check-out | 10 | 0 say free | 10 | $47.50 | $15 to $99 |
@@ -105,7 +105,7 @@ Compiled by the Journeyed data desk. Published by [Luke Davis](https://journeyed
 
 What counts as a fee: a charge the hotel states on its own website for self-parking, valet parking, a resort, destination or amenity fee, a pet, smoking in a room, a security deposit or card hold, early check-in or late check-out. A hotel that states the charge is free, or that there is none, is counted as stating a policy. A hotel whose website says nothing is not counted either way.
 
-Which hotels: every hotel, motel, inn and hostel published for the Los Angeles area (2,608 this edition). Only a hotel whose own website states a fee enters a figure; no booking site, review site or guest report is read. Each fact is read within the website's robots.txt and carries its source URL and the date it was checked in the CSV.
+Which hotels: every hotel, motel, inn and hostel published for the Los Angeles area (2,602 this edition). Only a hotel whose own website states a fee enters a figure; no booking site, review site or guest report is read. Each fact is read within the website's robots.txt and carries its source URL and the date it was checked in the CSV.
 
 How medians are taken: one value per hotel, the latest the crawler read, with "free" and "none" counted as a policy but not as an amount. A median is shown only with at least 5 stated amounts and an area only with at least 5 hotels stating the fee; below that the cell says "too few to report". Amounts are per night as the hotel states them, except pet fees, which are per stay or per night as stated.
 
@@ -113,7 +113,7 @@ Editions: the index is published monthly, on the first business Tuesday, from th
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,225 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 457 of those websites so far. A website our crawler opened but found no such detail on is not among the 457, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 

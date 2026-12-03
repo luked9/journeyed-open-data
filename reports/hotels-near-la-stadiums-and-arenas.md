@@ -4,14 +4,14 @@ Hotels Near LA Stadiums and Arenas. Published 2026-10-03. Data checked December 
 
 We counted the hotels within 1, 3 and 5 miles of 12 stadiums and arenas in the Los Angeles area, and what those hotels say about parking and breakfast on their own websites.
 
-Sample: 1,498 hotel and venue pairs within 3 miles, out of 458 hotel websites with a detail read and 2,608 hotels in the market.
+Sample: 1,475 hotel and venue pairs within 3 miles, out of 457 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **102** hotels within 3 miles of SoFi Stadium (15 within 1 mile, 247 within 5 miles)
+- **96** hotels within 3 miles of SoFi Stadium (14 within 1 mile, 241 within 5 miles)
 - **215** hotels within 3 miles of Crypto.com Arena, the most of any venue (73 within 1 mile)
 - **26** hotels within 3 miles of Rose Bowl Stadium, the fewest (1 within 1 mile, 64 within 5 miles)
-- **10%** of hotels within 3 miles of a venue state a parking price (152 of 1,498 hotel and venue pairs)
+- **10%** of hotels within 3 miles of a venue state a parking price (152 of 1,475 hotel and venue pairs)
 
 ## Key findings
 
@@ -19,7 +19,7 @@ Sample: 1,498 hotel and venue pairs within 3 miles, out of 458 hotel websites wi
 - Dodger Stadium: 174 hotels within 3 miles, 7 within 1 mile and 298 within 5 miles.
 - Angel Stadium: 169 hotels within 3 miles, 10 within 1 mile and 221 within 5 miles.
 - Hollywood Bowl: 169 hotels within 3 miles, 53 within 1 mile and 325 within 5 miles.
-- Across all 12 venues there are 1,498 hotel and venue pairs within 3 miles, and in 152 of them (10%) the hotel states a self-parking price on its own website.
+- Across all 12 venues there are 1,475 hotel and venue pairs within 3 miles, and in 152 of them (10%) the hotel states a self-parking price on its own website.
 
 ## How many hotels are near each LA stadium and arena?
 
@@ -39,10 +39,10 @@ The LA28 venue list for the 2028 Olympic and Paralympic Games includes SoFi Stad
 | [Hollywood Bowl](https://journeyed.org/hotels/los-angeles/anchors/hollywood-bowl/) | 53 | 169 | 325 |
 | [Honda Center](https://journeyed.org/hotels/los-angeles/anchors/honda-center/) | 3 | 163 | 223 |
 | [Los Angeles Memorial Coliseum](https://journeyed.org/hotels/los-angeles/anchors/la-memorial-coliseum/) | 10 | 122 | 315 |
-| [Toyota Sports Performance Center](https://journeyed.org/hotels/los-angeles/anchors/toyota-sports-performance-center/) | 16 | 118 | 179 |
-| [Intuit Dome](https://journeyed.org/hotels/los-angeles/anchors/intuit-dome/) | 26 | 109 | 238 |
-| [SoFi Stadium](https://journeyed.org/hotels/los-angeles/anchors/sofi-stadium/) | 15 | 102 | 247 |
-| [Kia Forum](https://journeyed.org/hotels/los-angeles/anchors/kia-forum/) | 12 | 101 | 240 |
+| [Toyota Sports Performance Center](https://journeyed.org/hotels/los-angeles/anchors/toyota-sports-performance-center/) | 16 | 113 | 173 |
+| [Intuit Dome](https://journeyed.org/hotels/los-angeles/anchors/intuit-dome/) | 25 | 103 | 232 |
+| [SoFi Stadium](https://journeyed.org/hotels/los-angeles/anchors/sofi-stadium/) | 14 | 96 | 241 |
+| [Kia Forum](https://journeyed.org/hotels/los-angeles/anchors/kia-forum/) | 11 | 95 | 234 |
 | [Dignity Health Sports Park](https://journeyed.org/hotels/los-angeles/anchors/dignity-health-sports-park/) | 2 | 30 | 104 |
 | [Rose Bowl Stadium](https://journeyed.org/hotels/los-angeles/anchors/rose-bowl/) | 1 | 26 | 64 |
 
@@ -60,10 +60,10 @@ For event nights the practical questions are whether the hotel charges for parki
 | Hollywood Bowl | 169 | 18 | 9 | $23.50 | 5 |
 | Honda Center | 163 | 20 | 10 | $29 | 15 |
 | Los Angeles Memorial Coliseum | 122 | 7 | 3 |  | 2 |
-| Toyota Sports Performance Center | 118 | 16 | 12 |  | 5 |
-| Intuit Dome | 109 | 15 | 14 |  | 4 |
-| SoFi Stadium | 102 | 16 | 15 |  | 4 |
-| Kia Forum | 101 | 15 | 14 |  | 4 |
+| Toyota Sports Performance Center | 113 | 16 | 12 |  | 5 |
+| Intuit Dome | 103 | 15 | 14 |  | 4 |
+| SoFi Stadium | 96 | 16 | 15 |  | 4 |
+| Kia Forum | 95 | 15 | 14 |  | 4 |
 | Dignity Health Sports Park | 30 | 3 | 3 |  | 1 |
 | Rose Bowl Stadium | 26 | 2 | 2 |  | 1 |
 
@@ -88,7 +88,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,608 hotels, motels, inns and hostels. 2,225 of them list their own website, and we have read at least one detail about the stay from 458 of those websites so far. A website our crawler opened but found no such detail on is not among the 458, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 457 of those websites so far. A website our crawler opened but found no such detail on is not among the 457, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 

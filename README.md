@@ -32,10 +32,10 @@ Hotels in Los Angeles with sourced facts (check-in and check-out times, parking,
 
 | File | What | Rows |
 |---|---|---|
-| [los-angeles/hotels.csv](los-angeles/hotels.csv) | Hotels in Los Angeles | 2608 |
-| [los-angeles/facts.csv](los-angeles/facts.csv) | Sourced hotel facts, Los Angeles | 10622 |
+| [los-angeles/hotels.csv](los-angeles/hotels.csv) | Hotels in Los Angeles | 2602 |
+| [los-angeles/facts.csv](los-angeles/facts.csv) | Sourced hotel facts, Los Angeles | 10048 |
 | [los-angeles/questions.csv](los-angeles/questions.csv) | Questions and direct answers, Los Angeles | 401 |
-| [los-angeles/rankings.csv](los-angeles/rankings.csv) | Full rankings per question, Los Angeles | 17453 |
+| [los-angeles/rankings.csv](los-angeles/rankings.csv) | Full rankings per question, Los Angeles | 17328 |
 | [los-angeles/anchors.csv](los-angeles/anchors.csv) | Anchors (airports, venues, areas), Los Angeles | 138 |
 | [los-angeles/hotels.json](los-angeles/hotels.json) | Hotels, facts and rankings in one JSON file, Los Angeles |  |
 
@@ -92,7 +92,7 @@ Attribute as: Journeyed (https://journeyed.org/), CC BY 4.0, with a link to the 
 
 Contents
 --------
-- Los Angeles: 2608 hotels, 10622 sourced facts, 401 questions, 17453 ranking rows, 138 anchors
+- Los Angeles: 2602 hotels, 10048 sourced facts, 401 questions, 17328 ranking rows, 138 anchors
 
 Los Angeles:
   https://journeyed.org/data/open/los-angeles/hotels.csv     one row per hotel (place record, score, page URL)

@@ -39,7 +39,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 2608,
+      "rows": 2602,
       "schema": {
         "fields": [
           {
@@ -147,7 +147,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 10622,
+      "rows": 10048,
       "schema": {
         "fields": [
           {
@@ -283,7 +283,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 17453,
+      "rows": 17328,
       "schema": {
         "fields": [
           {

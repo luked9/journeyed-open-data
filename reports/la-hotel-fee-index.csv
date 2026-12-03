@@ -245,7 +245,6 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Montrose at Beverly Hills,https://journeyed.org/hotel/montrose-at-beverly-hills-west-hollywood-adad38/,West Hollywood,pets.feePeriod,per-stay,,https://www.montrosewesthollywood.com/,2026-10-03
 2026-12,Mosaic Hotel,https://journeyed.org/hotel/mosaic-hotel-beverly-hills-67e7a4/,Beverly Hills,parking.fee,50,USD,https://www.mosaichotel.com/our-hotel/,2026-11-27
 2026-12,Mosaic Hotel,https://journeyed.org/hotel/mosaic-hotel-beverly-hills-67e7a4/,Beverly Hills,pets.feePeriod,per-night,,https://www.mosaichotel.com/our-hotel/,2026-11-27
-2026-12,Motel 6,https://journeyed.org/hotel/motel-6-inglewood-98a4b0/,Inglewood,smoking.fee,250,USD,https://www.motel6lax.us/faqs,2026-11-27
 2026-12,Motel Moonlight,https://journeyed.org/hotel/motel-moonlight-anaheim-ca0a41/,Anaheim,parking.fee,0,USD,https://www.moonlightmotelanaheim.com/overview,2026-10-11
 2026-12,My Sunshine Hotel,https://journeyed.org/hotel/my-sunshine-hotel-los-angeles-2a4b49/,Downtown Los Angeles,parking.fee,0,USD,https://www.mysunshinehotella.us/amenities.html,2026-11-27
 2026-12,Newport Bay Inn,https://journeyed.org/hotel/newport-bay-inn-costa-mesa-6fe5ce/,Costa Mesa,parking.fee,0,USD,https://www.newportbayinncostamesa.us/amenities.html,2026-12-01
