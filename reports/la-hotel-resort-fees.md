@@ -4,12 +4,12 @@ Resort and Destination Fees at LA Hotels. Published 2026-10-03. Data checked Dec
 
 31 hotels in the Los Angeles area state on their own website whether they charge a resort, destination or amenity fee. 25 state a daily amount, from $3 to $125, and 6 say they charge none.
 
-Sample: 31 hotels that state a resort fee policy, out of 457 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 31 hotels that state a resort fee policy, out of 460 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
 - **$40** median stated daily resort fee (25 hotels stating an amount, from $3 to $125)
-- **31** hotels state their resort fee policy (of 457 hotel websites with a detail read (7%))
+- **31** hotels state their resort fee policy (of 460 hotel websites with a detail read (7%))
 - **$250** median stated smoking fee (37 hotels, from $100 to $2000)
 - **$100** median stated security deposit (40 hotels, from $50 to $500)
 
@@ -19,11 +19,11 @@ Sample: 31 hotels that state a resort fee policy, out of 457 hotel websites with
 - The median stated fee is $40 a day, the middle half runs from $25 to $50.72 and the range is $3 to $125.
 - 37 hotels state a fee for smoking in a room. The median is $250 and the highest is $2000.
 - 40 hotels state a security deposit or card hold. The median is $100.
-- Of the 352 hotels that mention Wi-Fi, 350 (99%) say it is free.
+- Of the 353 hotels that mention Wi-Fi, 351 (99%) say it is free.
 
 ## How many LA hotels state a resort fee, and how much is it?
 
-Most hotel websites say nothing about a resort fee either way: of the 457 websites we have read at least one detail from, 31 do. That silence is not proof of no fee, since a fee can sit inside the booking flow where our crawler does not go.
+Most hotel websites say nothing about a resort fee either way: of the 460 websites we have read at least one detail from, 31 do. That silence is not proof of no fee, since a fee can sit inside the booking flow where our crawler does not go.
 
 California's SB 478 took effect on July 1, 2024 and makes it unlawful to advertise a price that leaves out mandatory fees other than government taxes.
 
@@ -103,7 +103,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 457 of those websites so far. A website our crawler opened but found no such detail on is not among the 457, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 460 of those websites so far. A website our crawler opened but found no such detail on is not among the 460, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 
