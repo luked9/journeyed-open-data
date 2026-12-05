@@ -4,7 +4,7 @@ Super Bowl LXI Hotel Parking and Fees Near SoFi Stadium. Published 2026-12-03. D
 
 Super Bowl LXI is at SoFi Stadium in Inglewood. Of 96 hotels within 3 miles of SoFi Stadium, 35 state what parking costs on their own website: 16 say self-parking is free and 17 state a self-parking price, from $15 to $85, with a median of $25. These are the hotels' stated daily prices, not event-night rates.
 
-Sample: 65 hotels within 5 miles of SoFi Stadium that state a parking or resort fee policy, out of 460 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 65 hotels within 5 miles of SoFi Stadium that state a parking or resort fee policy, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
@@ -68,16 +68,16 @@ Every hotel within 3 miles of SoFi Stadium that states a parking price on its ow
 | Hotel | Distance | Parking | Stated price | Source | Checked |
 | --- | ---: | --- | ---: | --- | --- |
 | [The Anthem Los Angeles Stadium District, Tapestry by Hilton](https://journeyed.org/hotel/the-anthem-los-angeles-stadium-district-tapestry-by-hilton-inglewood-a4ac55/) | 0.6 mi | Valet | $60.50 | [Hotel page](https://www.anthemhotella.com/) | October 2026 |
-| [Holly Crest Hotel](https://journeyed.org/hotel/holly-crest-hotel-inglewood-3cce81/) | 0.6 mi | Self-parking | Free | [Hotel page](https://www.hollycrestinglewood.com/weekly-hotel-inglewood/) | November 2026 |
+| [Holly Crest Hotel](https://journeyed.org/hotel/holly-crest-hotel-inglewood-3cce81/) | 0.6 mi | Self-parking | Free | [Hotel page](https://www.hollycrestinglewood.com/weekly-hotel-inglewood/) | December 2026 |
 | [LA Adventure Hotel](https://journeyed.org/hotel/la-adventure-hotel-inglewood-09a075/) | 0.8 mi | Self-parking | Free | [Hotel page](https://www.laadventureinglewood.com/amenities-services/) | November 2026 |
-| [Geneva Motel](https://journeyed.org/hotel/geneva-motel-inglewood-455aa6/) | 1.4 mi | Self-parking | Free | [Hotel page](https://www.genevainnlax.com/amenities/) | November 2026 |
-| [Crystal Inn Suites & Spas LAX](https://journeyed.org/hotel/crystal-inn-suites-and-spas-lax-inglewood-6dffc6/) | 1.4 mi | Self-parking | Free | [Hotel page](https://www.crystalinnlax.com/amenities/) | November 2026 |
-| [Tourist Lodge](https://journeyed.org/hotel/tourist-lodge-inglewood-0687c1/) | 1.5 mi | Self-parking | Free | [Hotel page](https://www.touristlodgeinglewood.us/amenities.html) | November 2026 |
+| [Geneva Motel](https://journeyed.org/hotel/geneva-motel-inglewood-455aa6/) | 1.4 mi | Self-parking | Free | [Hotel page](https://www.genevainnlax.com/amenities/) | December 2026 |
+| [Crystal Inn Suites & Spas LAX](https://journeyed.org/hotel/crystal-inn-suites-and-spas-lax-inglewood-6dffc6/) | 1.4 mi | Self-parking | Free | [Hotel page](https://www.crystalinnlax.com/amenities/) | December 2026 |
+| [Tourist Lodge](https://journeyed.org/hotel/tourist-lodge-inglewood-0687c1/) | 1.5 mi | Self-parking | Free | [Hotel page](https://www.touristlodgeinglewood.us/amenities.html) | December 2026 |
 | [Encore Inn](https://journeyed.org/hotel/encore-inn-inglewood-bfca1e/) | 1.5 mi | Self-parking | Free | [Hotel page](https://www.encoreinnlax.com/overview) | October 2026 |
-| [Casa Bell Motel](https://journeyed.org/hotel/casa-bell-motel-inglewood-2fe9e6/) | 1.5 mi | Self-parking | Free | [Hotel page](https://www.casabellmotelinglewood.com/amenities-services/) | November 2026 |
+| [Casa Bell Motel](https://journeyed.org/hotel/casa-bell-motel-inglewood-2fe9e6/) | 1.5 mi | Self-parking | Free | [Hotel page](https://www.casabellmotelinglewood.com/amenities-services/) | December 2026 |
 | [Empire Inn LAX](https://journeyed.org/hotel/empire-inn-lax-los-angeles-a33244/) | 1.6 mi | Self-parking | Free | [Hotel page](https://www.empireinnlax.com/overview) | October 2026 |
 | [Best Western Plus Suites Hotel - LAX Airport LA Stadium](https://journeyed.org/hotel/best-western-plus-suites-hotel-lax-airport-la-stadium-inglewood-4e4e50/) | 1.6 mi | Self-parking | $25 | [Hotel page](https://www.bestwestern.com/en_US/book/hotels-in-inglewood/best-western-plus-suites-hotel-lax-airport-la-stadium/propertyCode.05517.html) | October 2026 |
-| [Trend Hotel LAX](https://journeyed.org/hotel/trend-hotel-lax-inglewood-ad1aaa/) | 1.7 mi | Self-parking | Free | [Hotel page](https://www.trendhotellax.com/amenities-services/) | November 2026 |
+| [Trend Hotel LAX](https://journeyed.org/hotel/trend-hotel-lax-inglewood-ad1aaa/) | 1.7 mi | Self-parking | Free | [Hotel page](https://www.trendhotellax.com/amenities-services/) | December 2026 |
 | [Motel 6 Los Angeles, CA - LAX](https://journeyed.org/hotel/motel-6-los-angeles-ca-lax-inglewood-9bc19a/) | 1.7 mi | Self-parking | $20 | [Hotel page](https://www.motel6.com/property/motel-inglewood-california-us-294400/) | December 2026 |
 | [Hampton Inn Los Angeles Intl Airport Hawthorne](https://journeyed.org/hotel/hampton-inn-los-angeles-intl-airport-hawthorne-hawthorne-c84688/) | 1.7 mi | Self-parking | $15 | [Hotel page](https://www.hilton.com/en/hotels/laxhthx-hampton-los-angeles-intl-airport-hawthorne/hotel-info/) | October 2026 |
 | [Best Western Airpark Hotel](https://journeyed.org/hotel/best-western-airpark-hotel-inglewood-7a6c69/) | 1.7 mi | Self-parking | $20 | [Hotel page](https://www.bestwestern.com/en-us/book/hotel/inglewood/best-western-airpark-hotel-lax-airport-la-stadium-area/05459) | December 2026 |
@@ -90,7 +90,7 @@ Every hotel within 3 miles of SoFi Stadium that states a parking price on its ow
 | [The Westin Los Angeles Airport](https://journeyed.org/hotel/the-westin-los-angeles-airport-los-angeles-59e64c/) | 2.1 mi | Valet | $99 | [Hotel page](https://www.marriott.com/en-us/hotels/laxwi-the-westin-los-angeles-airport/overview/) | October 2026 |
 | [Hawthorne Plaza Inn](https://journeyed.org/hotel/hawthorne-plaza-inn-hawthorne-4bfbf9/) | 2.3 mi | Self-parking | Free | [Hotel page](https://www.hawthorneplazainn.com/overview) | October 2026 |
 | [Best Western Airport Plaza Inn](https://journeyed.org/hotel/best-western-airport-plaza-inn-inglewood-9ddb46/) | 2.4 mi | Self-parking | $20 | [Hotel page](https://www.bestwestern.com/en-us/book/hotel/inglewood/best-western-airport-hotel-lax-airport-la-stadium/05463) | December 2026 |
-| [Los Angeles Inn and Suites](https://journeyed.org/hotel/los-angeles-inn-and-suites-los-angeles-8ac74c/) | 2.4 mi | Self-parking | Free | [Hotel page](https://www.losangelesinnlax.com/cheap-motel-la-area/) | November 2026 |
+| [Los Angeles Inn and Suites](https://journeyed.org/hotel/los-angeles-inn-and-suites-los-angeles-8ac74c/) | 2.4 mi | Self-parking | Free | [Hotel page](https://www.losangelesinnlax.com/cheap-motel-la-area/) | December 2026 |
 | [Hilton Los Angeles Airport](https://journeyed.org/hotel/hilton-los-angeles-airport-los-angeles-d583ed/) | 2.5 mi | Self-parking | $74 | [Hotel page](https://www.hilton.com/en/hotels/laxahhh-hilton-los-angeles-airport/hotel-info/) | October 2026 |
 | [Hilton Los Angeles Airport](https://journeyed.org/hotel/hilton-los-angeles-airport-los-angeles-d583ed/) | 2.5 mi | Valet | $86 | [Hotel page](https://www.hilton.com/en/hotels/laxahhh-hilton-los-angeles-airport/hotel-info/) | October 2026 |
 | [El Rancho Inn](https://journeyed.org/hotel/el-rancho-inn-hawthorne-e9ddd1/) | 2.6 mi | Self-parking | Free | [Hotel page](https://www.elranchoinnhawthorne.us/amenities.html) | November 2026 |
@@ -136,7 +136,7 @@ Most prices were read by our crawler. Some hotel brands' websites block crawlers
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, by our crawler within each site's robots.txt or, where a brand's site blocks crawlers, by a person in a normal browser, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 460 of those websites so far. A website our crawler opened but found no such detail on is not among the 460, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 462 of those websites so far. A website our crawler opened but found no such detail on is not among the 462, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 
