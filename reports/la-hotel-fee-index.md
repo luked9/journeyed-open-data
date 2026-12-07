@@ -2,16 +2,16 @@
 
 The Journeyed LA Hotel Fee Index. Published 2026-10-14. Data checked December 2026.
 
-A monthly index of the fees hotels in the Los Angeles area state on their own websites. December 2026 edition: 217 hotels state a self-parking price and 155 (71%) say it is free, with a median charge of $30 a night where one is charged. 27 hotels state a resort or destination fee amount, median $35 a night. 49 state a pet fee, median $100.
+A monthly index of the fees hotels in the Los Angeles area state on their own websites. December 2026 edition: 218 hotels state a self-parking price and 155 (71%) say it is free, with a median charge of $30 a night where one is charged. 27 hotels state a resort or destination fee amount, median $35 a night. 49 state a pet fee, median $100.
 
-Sample: 284 hotels that state at least one fee, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 285 hotels that state at least one fee, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
 
 Edition: December 2026 (data checked through December 2026). Next edition: first business Tuesday of January 2027.
 
 ## Headline numbers
 
 - **$30** median stated self-parking charge per night, where one is charged (53 hotels stating a charge, from $10 to $85)
-- **71%** of hotels that state a self-parking price say it is free (155 of 217 hotels stating a self-parking price)
+- **71%** of hotels that state a self-parking price say it is free (155 of 218 hotels stating a self-parking price)
 - **$35** median stated resort or destination fee per night (27 hotels stating an amount, from $3 to $125)
 - **7%** of hotel websites read state a resort fee policy, or that there is none (33 of 462 hotel websites with a detail read)
 - **$100** median stated pet fee (49 hotels stating a fee, from $25 to $350)
@@ -19,8 +19,8 @@ Edition: December 2026 (data checked through December 2026). Next edition: first
 
 ## Key findings
 
-- 284 hotels in the Los Angeles area state at least one fee in this index on their own website, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
-- Self-parking: 217 hotels state a price, 155 (71%) say it is free, and the 53 that state a charge have a median of $30 a night, the middle half from $21 to $40, range $10 to $85.
+- 285 hotels in the Los Angeles area state at least one fee in this index on their own website, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
+- Self-parking: 218 hotels state a price, 155 (71%) say it is free, and the 53 that state a charge have a median of $30 a night, the middle half from $21 to $40, range $10 to $85.
 - Valet: 33 hotels state a charge, median $60 a night, range $25 to $85.
 - Resort, destination or amenity fee: 33 hotels state a policy, 6 say there is none, and the 27 that state an amount have a median of $35 a night, range $3 to $125.
 - Pet fee: 49 hotels state an amount, median $100, range $25 to $350.
@@ -38,7 +38,7 @@ The FTC's Rule on Unfair or Deceptive Fees took effect on May 12, 2025 and requi
 
 | Fee | Hotels stating a policy | Say it is free or none | State an amount | Median | Range |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Self-parking, per night | 217 | 155 say free | 53 | $30 | $10 to $85 |
+| Self-parking, per night | 218 | 155 say free | 53 | $30 | $10 to $85 |
 | Valet parking, per night | 33 | 0 say free | 33 | $60 | $25 to $85 |
 | Resort, destination or amenity fee, per night | 33 | 6 say none | 27 | $35 | $3 to $125 |
 | Pet fee, per stay or per night as stated | 49 | 0 say none | 49 | $100 | $25 to $350 |
@@ -61,7 +61,7 @@ The same counts for nine areas. An area with fewer than 5 hotels stating a fee i
 | Hollywood | 11 | 5 of 11 (45%) | $21 | too few to report |  |
 | West Hollywood | 7 | 3 of 7 (43%) | too few to report | 6 | $40 |
 | Santa Monica | 8 | 3 of 8 (38%) | too few to report | 6 | $37.50 |
-| LAX area | 15 | 12 of 15 (80%) | too few to report | too few to report |  |
+| LAX area | 16 | 12 of 16 (75%) | too few to report | too few to report |  |
 | Anaheim | 22 | 13 of 22 (59%) | $27 | too few to report |  |
 | Pasadena | too few to report |  |  | too few to report |  |
 | Long Beach | 13 | 9 of 13 (69%) | too few to report | too few to report |  |

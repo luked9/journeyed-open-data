@@ -2,36 +2,36 @@
 
 The LA Hotel Parking Report. Published 2026-10-03. Data checked December 2026.
 
-Of 217 hotels in the Los Angeles area that state a self-parking price on their own website, 155 say it is free. Where a price is charged, the median stated price is $30.
+Of 218 hotels in the Los Angeles area that state a self-parking price on their own website, 155 say it is free. Where a price is charged, the median stated price is $30.
 
-Sample: 217 hotels that state a self-parking price, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 218 hotels that state a self-parking price, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **71%** say self-parking is free (155 of 217 hotels that state a self-parking price)
+- **71%** say self-parking is free (155 of 218 hotels that state a self-parking price)
 - **$30** median stated self-parking price where one is charged (53 hotels stating a price, from $10 to $85)
 - **$60** median stated valet price (33 hotels stating a valet price, from $25 to $85)
-- **8%** of all hotels state a self-parking price (217 of 2,602 hotels in the market)
+- **8%** of all hotels state a self-parking price (218 of 2,602 hotels in the market)
 
 ## Key findings
 
-- Of the 2,602 hotels in the Los Angeles area, 217 (8%) state a self-parking price on their own website in a form software can read.
-- Of those 217, 155 (71%) say self-parking is free.
+- Of the 2,602 hotels in the Los Angeles area, 218 (8%) state a self-parking price on their own website in a form software can read.
+- Of those 218, 155 (71%) say self-parking is free.
 - 53 hotels state a price for self-parking. The median is $30, the middle half runs from $21 to $40 and the full range is $10 to $85.
 - 33 hotels state a valet price. The median is $60 and the range is $25 to $85.
-- 9 hotels say parking costs money without stating the price.
+- 10 hotels say parking costs money without stating the price.
 
 ## How many LA hotels say what parking costs?
 
-296 hotels say whether they have parking at all, and 289 of them say they do. Fewer go on to state the price: 217 hotels, or 47% of the 462 hotel websites we have read at least one detail from.
+296 hotels say whether they have parking at all, and 289 of them say they do. Fewer go on to state the price: 218 hotels, or 47% of the 462 hotel websites we have read at least one detail from.
 
 39 of the hotels we read say they have electric vehicle charging.
 
 **What hotels that state a self-parking price say**
 
-- Free: 155 of 217 (71%)
-- A stated price: 53 of 217 (24%)
-- Paid, price not stated: 9 of 217 (4%)
+- Free: 155 of 218 (71%)
+- A stated price: 53 of 218 (24%)
+- Paid, price not stated: 10 of 218 (5%)
 
 ## Where is hotel parking free, and where does it cost the most?
 
@@ -45,7 +45,7 @@ The split between free and paid parking depends on where the hotel is. The table
 | Long Beach | 13 | 9 of 13 (69%) | 4 |  |
 | Los Angeles (other areas) | 13 | 12 of 13 (92%) | 1 |  |
 | Hollywood | 11 | 5 of 11 (45%) | 6 | $21 |
-| Inglewood | 10 | 9 of 10 (90%) | 1 |  |
+| Inglewood | 11 | 9 of 11 (82%) | 2 |  |
 | Santa Monica | 8 | 3 of 8 (38%) | 5 |  |
 | Glendale | 7 | 5 of 7 (71%) | 2 |  |
 | West Hollywood | 7 | 3 of 7 (43%) | 4 |  |

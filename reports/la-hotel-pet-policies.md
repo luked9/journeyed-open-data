@@ -2,34 +2,34 @@
 
 Pet Policies Across LA Hotels. Published 2026-10-03. Data checked December 2026.
 
-Of 218 hotels in the Los Angeles area that state a pet policy on their own website, 91 allow pets, 103 do not, and 24 take service animals only. The median stated pet fee is $100.
+Of 217 hotels in the Los Angeles area that state a pet policy on their own website, 91 allow pets, 102 do not, and 24 take service animals only. The median stated pet fee is $100.
 
-Sample: 218 hotels that state a pet policy, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 217 hotels that state a pet policy, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **42%** allow pets (91 of 218 hotels that state a pet policy)
+- **42%** allow pets (91 of 217 hotels that state a pet policy)
 - **$100** median stated pet fee (49 hotels stating a fee, from $25 to $350)
 - **40 lb** median stated weight limit (39 hotels stating a limit)
 - **83%** of stated limits allow two pets per room (34 of 41 hotels stating a limit)
 
 ## Key findings
 
-- Of the 2,602 hotels in the Los Angeles area, 218 (8%) state a pet policy on their own website.
-- Of those 218, 91 (42%) allow pets, 103 (47%) do not, and 24 (11%) say service animals only.
+- Of the 2,602 hotels in the Los Angeles area, 217 (8%) state a pet policy on their own website.
+- Of those 217, 91 (42%) allow pets, 102 (47%) do not, and 24 (11%) say service animals only.
 - 49 hotels state a pet fee. The median is $100, the middle half runs from $50 to $150 and the range is $25 to $350.
 - Of the 46 hotels that say how the fee is charged, 31 (67%) charge it once per stay and 15 charge it per night.
 - 39 hotels state a weight limit. The median is 40 pounds and the range is 15 to 100 pounds.
 
 ## How many LA hotels allow pets?
 
-Fewer than half of the hotel websites we could read state a pet policy: 218 of the 462 hotel websites we have read at least one detail from state one.
+Fewer than half of the hotel websites we could read state a pet policy: 217 of the 462 hotel websites we have read at least one detail from state one.
 
 **What hotels that state a pet policy say**
 
-- Pets allowed: 91 of 218 (42%)
-- No pets: 103 of 218 (47%)
-- Service animals only: 24 of 218 (11%)
+- Pets allowed: 91 of 217 (42%)
+- No pets: 102 of 217 (47%)
+- Service animals only: 24 of 217 (11%)
 
 ## Which areas have the most hotels that say pets are welcome?
 

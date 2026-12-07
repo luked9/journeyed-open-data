@@ -4,16 +4,16 @@ Super Bowl LXI Hotel Parking and Fees Near SoFi Stadium. Published 2026-12-03. D
 
 Super Bowl LXI is at SoFi Stadium in Inglewood. Of 96 hotels within 3 miles of SoFi Stadium, 35 state what parking costs on their own website: 16 say self-parking is free and 17 state a self-parking price, from $15 to $85, with a median of $25. These are the hotels' stated daily prices, not event-night rates.
 
-Sample: 65 hotels within 5 miles of SoFi Stadium that state a parking or resort fee policy, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 66 hotels within 5 miles of SoFi Stadium that state a parking or resort fee policy, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
 - **35** hotels within 3 miles of SoFi Stadium state a parking price (of 96 hotels within 3 miles; 14 within 1 mile, 241 within 5 miles)
 - **$25** median stated self-parking price within 3 miles, where one is charged (17 hotels stating a price, from $15 to $85)
 - **$30** median stated self-parking price within 5 miles, where one is charged (37 hotels stating a price, from $12 to $85)
-- **16** hotels within 3 miles say self-parking is free (of 36 hotels that state a self-parking policy)
+- **16** hotels within 3 miles say self-parking is free (of 37 hotels that state a self-parking policy)
 - **0** hotels within 3 miles state a resort, destination or amenity fee (0 say they charge none)
-- **58** hotels within 3 miles state none of these on their own website (of 96 hotels; not stated does not mean free or no fee)
+- **57** hotels within 3 miles state none of these on their own website (of 96 hotels; not stated does not mean free or no fee)
 - **40** hotels within 3 miles have no working website of their own (of 96 hotels: no website on record, or one that is dead, parked, for sale, suspended, taken over or a listing page, so a visitor cannot check parking before arriving)
 
 ## Key findings
@@ -23,9 +23,9 @@ Sample: 65 hotels within 5 miles of SoFi Stadium that state a parking or resort 
 - Within 3 miles: 17 hotels state a self-parking price, from $15 to $85, median $25; 16 say self-parking is free; 6 state a valet price, from $60.50 to $99.
 - Within 5 miles: 37 hotels state a self-parking price, from $12 to $85, median $30; 22 say self-parking is free; 7 state a valet price, from $49 to $99.
 - Resort, destination or amenity fee within 3 miles of SoFi Stadium: 0 hotels state an amount, and 0 say they charge none.
-- 58 of the 96 hotels within 3 miles of SoFi Stadium state none of these on their own website. That means the website does not say, not that parking is free or that there is no fee.
-- For 40 of those 58, there is no working website of the hotel's own to say it: none is on record, or the one on record is dead, parked, for sale, suspended, taken over or a listing page. A visitor can find out what parking costs only by calling or at the desk.
-- 3 hotels within 3 miles of SoFi Stadium say parking costs money without stating the price.
+- 57 of the 96 hotels within 3 miles of SoFi Stadium state none of these on their own website. That means the website does not say, not that parking is free or that there is no fee.
+- For 40 of those 57, there is no working website of the hotel's own to say it: none is on record, or the one on record is dead, parked, for sale, suspended, taken over or a listing page. A visitor can find out what parking costs only by calling or at the desk.
+- 4 hotels within 3 miles of SoFi Stadium say parking costs money without stating the price.
 
 ## What do hotels near SoFi Stadium say parking costs?
 
@@ -54,8 +54,8 @@ A resort, destination or amenity fee is a mandatory daily charge on top of the r
 | Distance | Hotels | State a resort, destination or amenity fee | Fee range | Say there is no such fee | State none of these |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Within 1 mile | 14 | 0 |  | 0 | 11 |
-| Within 3 miles | 96 | 0 |  | 0 | 58 |
-| Within 5 miles | 241 | 0 |  | 2 | 176 |
+| Within 3 miles | 96 | 0 |  | 0 | 57 |
+| Within 5 miles | 241 | 0 |  | 2 | 175 |
 
 "State none of these" counts hotels whose website states no self-parking price, no valet price and no resort fee policy in a form we could read, and hotels with no working website of their own. It does not mean the hotel has no parking or no fee.
 
@@ -69,7 +69,7 @@ Every hotel within 3 miles of SoFi Stadium that states a parking price on its ow
 | --- | ---: | --- | ---: | --- | --- |
 | [The Anthem Los Angeles Stadium District, Tapestry by Hilton](https://journeyed.org/hotel/the-anthem-los-angeles-stadium-district-tapestry-by-hilton-inglewood-a4ac55/) | 0.6 mi | Valet | $60.50 | [Hotel page](https://www.anthemhotella.com/) | October 2026 |
 | [Holly Crest Hotel](https://journeyed.org/hotel/holly-crest-hotel-inglewood-3cce81/) | 0.6 mi | Self-parking | Free | [Hotel page](https://www.hollycrestinglewood.com/weekly-hotel-inglewood/) | December 2026 |
-| [LA Adventure Hotel](https://journeyed.org/hotel/la-adventure-hotel-inglewood-09a075/) | 0.8 mi | Self-parking | Free | [Hotel page](https://www.laadventureinglewood.com/amenities-services/) | November 2026 |
+| [LA Adventure Hotel](https://journeyed.org/hotel/la-adventure-hotel-inglewood-09a075/) | 0.8 mi | Self-parking | Free | [Hotel page](https://www.laadventureinglewood.com/amenities-services/) | December 2026 |
 | [Geneva Motel](https://journeyed.org/hotel/geneva-motel-inglewood-455aa6/) | 1.4 mi | Self-parking | Free | [Hotel page](https://www.genevainnlax.com/amenities/) | December 2026 |
 | [Crystal Inn Suites & Spas LAX](https://journeyed.org/hotel/crystal-inn-suites-and-spas-lax-inglewood-6dffc6/) | 1.4 mi | Self-parking | Free | [Hotel page](https://www.crystalinnlax.com/amenities/) | December 2026 |
 | [Tourist Lodge](https://journeyed.org/hotel/tourist-lodge-inglewood-0687c1/) | 1.5 mi | Self-parking | Free | [Hotel page](https://www.touristlodgeinglewood.us/amenities.html) | December 2026 |
@@ -94,7 +94,7 @@ Every hotel within 3 miles of SoFi Stadium that states a parking price on its ow
 | [Hilton Los Angeles Airport](https://journeyed.org/hotel/hilton-los-angeles-airport-los-angeles-d583ed/) | 2.5 mi | Self-parking | $74 | [Hotel page](https://www.hilton.com/en/hotels/laxahhh-hilton-los-angeles-airport/hotel-info/) | October 2026 |
 | [Hilton Los Angeles Airport](https://journeyed.org/hotel/hilton-los-angeles-airport-los-angeles-d583ed/) | 2.5 mi | Valet | $86 | [Hotel page](https://www.hilton.com/en/hotels/laxahhh-hilton-los-angeles-airport/hotel-info/) | October 2026 |
 | [El Rancho Inn](https://journeyed.org/hotel/el-rancho-inn-hawthorne-e9ddd1/) | 2.6 mi | Self-parking | Free | [Hotel page](https://www.elranchoinnhawthorne.us/amenities.html) | November 2026 |
-| [Jet Inn](https://journeyed.org/hotel/jet-inn-los-angeles-c9d0a8/) | 2.6 mi | Self-parking | Free | [Hotel page](https://www.jetinn-la.us/amenities.html) | November 2026 |
+| [Jet Inn](https://journeyed.org/hotel/jet-inn-los-angeles-c9d0a8/) | 2.6 mi | Self-parking | Free | [Hotel page](https://www.jetinn-la.us/amenities.html) | December 2026 |
 | [TownePlace Suites by Marriott Los Angeles LAX/Hawthorne](https://journeyed.org/hotel/towneplace-suites-by-marriott-los-angeles-lax-hawthorne-hawthorne-15ce22/) (Cloute, Journeyed's parent company, works with this hotel.) | 2.6 mi | Self-parking | $25 | [Hotel page](https://www.marriott.com/en-us/hotels/laxth-towneplace-suites-los-angeles-lax-hawthorne/overview/) | October 2026 |
 | [Los Angeles Airport Marriott](https://journeyed.org/hotel/los-angeles-airport-marriott-los-angeles-2ccce5/) | 2.7 mi | Self-parking | $85 | [Hotel page](https://www.marriott.com/en-us/hotels/laxap-los-angeles-airport-marriott/overview/) | October 2026 |
 | [Los Angeles Airport Marriott](https://journeyed.org/hotel/los-angeles-airport-marriott-los-angeles-2ccce5/) | 2.7 mi | Valet | $95 | [Hotel page](https://www.marriott.com/en-us/hotels/laxap-los-angeles-airport-marriott/overview/) | October 2026 |

@@ -9,8 +9,8 @@ Sample: 462 hotel websites with a detail read, out of 2,602 hotels in the market
 ## Headline numbers
 
 - **50%** state a check-in time (229 of 462 hotel websites with a detail read)
-- **52%** state what parking costs (240 of 462 hotel websites with a detail read)
-- **47%** state a pet policy (218 of 462 hotel websites with a detail read)
+- **52%** state what parking costs (241 of 462 hotel websites with a detail read)
+- **47%** state a pet policy (217 of 462 hotel websites with a detail read)
 - **7%** mention a resort fee, or say there is none (33 of 462 hotel websites with a detail read)
 
 ## Key findings
@@ -30,12 +30,12 @@ A low share does not mean hotels hide the detail on purpose. Many chain hotels k
 
 - Free Wi-Fi or a Wi-Fi fee: 355 of 462 (77%)
 - Whether there is parking: 296 of 462 (64%)
-- What parking costs: 240 of 462 (52%)
+- What parking costs: 241 of 462 (52%)
 - Accessible rooms: 238 of 462 (52%)
 - Check-out time: 237 of 462 (51%)
 - Check-in time: 229 of 462 (50%)
-- Pet policy: 218 of 462 (47%)
-- Pool: 182 of 462 (39%)
+- Pet policy: 217 of 462 (47%)
+- Pool: 183 of 462 (40%)
 - Smoking policy: 133 of 462 (29%)
 - Fitness room: 129 of 462 (28%)
 - Breakfast: 105 of 462 (23%)
@@ -57,12 +57,12 @@ Measured against all 2,602 hotels, including those with no website of their own 
 | --- | ---: | ---: | ---: |
 | Free Wi-Fi or a Wi-Fi fee | 355 | 77% | 14% |
 | Whether there is parking | 296 | 64% | 11% |
-| What parking costs | 240 | 52% | 9% |
+| What parking costs | 241 | 52% | 9% |
 | Accessible rooms | 238 | 52% | 9% |
 | Check-out time | 237 | 51% | 9% |
 | Check-in time | 229 | 50% | 9% |
-| Pet policy | 218 | 47% | 8% |
-| Pool | 182 | 39% | 7% |
+| Pet policy | 217 | 47% | 8% |
+| Pool | 183 | 40% | 7% |
 | Smoking policy | 133 | 29% | 5% |
 | Fitness room | 129 | 28% | 5% |
 | Breakfast | 105 | 23% | 4% |
