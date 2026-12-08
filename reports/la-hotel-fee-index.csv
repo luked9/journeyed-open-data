@@ -231,6 +231,10 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,L'Ermitage Beverly Hills,https://journeyed.org/hotel/lermitage-beverly-hills-beverly-hills-4385aa/,Beverly Hills,pets.fee,150,USD,https://www.lermitagebeverlyhills.com/about/pet-policy/,2026-12-07
 2026-12,L'Ermitage Beverly Hills,https://journeyed.org/hotel/lermitage-beverly-hills-beverly-hills-4385aa/,Beverly Hills,pets.feePeriod,per-stay,,https://www.lermitagebeverlyhills.com/about/pet-policy/,2026-12-07
 2026-12,Lexen Hotel,https://journeyed.org/hotel/lexen-hotel-los-angeles-10413e/,Hollywood,valet.fee,30,USD,https://www.lexenhotelhollywood.us/policies.html,2026-12-05
+2026-12,Lido House Autograph Collection,https://journeyed.org/hotel/lido-house-autograph-collection-newport-beach-d88697/,Newport Beach,valet.fee,69,USD,https://www.lidohousehotel.com/faq,2026-12-08
+2026-12,Lido House Autograph Collection,https://journeyed.org/hotel/lido-house-autograph-collection-newport-beach-d88697/,Newport Beach,resortFee,50,USD,https://www.lidohousehotel.com/faq,2026-12-08
+2026-12,Lido House Autograph Collection,https://journeyed.org/hotel/lido-house-autograph-collection-newport-beach-d88697/,Newport Beach,pets.fee,150,USD,https://www.lidohousehotel.com/places-to-stay-newport-beach,2026-12-08
+2026-12,Lido House Autograph Collection,https://journeyed.org/hotel/lido-house-autograph-collection-newport-beach-d88697/,Newport Beach,pets.feePeriod,per-stay,,https://www.lidohousehotel.com/places-to-stay-newport-beach,2026-12-08
 2026-12,Lincoln Motel,https://journeyed.org/hotel/lincoln-motel-pasadena-76befb/,Pasadena,parking.fee,0,USD,https://www.lincolnmotelpasadena.com/amenities/,2026-12-07
 2026-12,Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,parking.fee,25,USD,https://www.littleinnbythebay.com/amenities-services/,2026-12-01
 2026-12,Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,deposit,200,USD,https://www.littleinnbythebay.com/rooms-suites/,2026-12-01

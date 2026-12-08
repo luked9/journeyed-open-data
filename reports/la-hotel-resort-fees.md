@@ -1,29 +1,29 @@
-# The median stated resort fee at LA hotels is $35 a day
+# The median stated resort fee at LA hotels is $37.50 a day
 
 Resort and Destination Fees at LA Hotels. Published 2026-10-03. Data checked December 2026.
 
-33 hotels in the Los Angeles area state on their own website whether they charge a resort, destination or amenity fee. 27 state a daily amount, from $3 to $125, and 6 say they charge none.
+34 hotels in the Los Angeles area state on their own website whether they charge a resort, destination or amenity fee. 28 state a daily amount, from $3 to $125, and 6 say they charge none.
 
-Sample: 33 hotels that state a resort fee policy, out of 462 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 34 hotels that state a resort fee policy, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **$35** median stated daily resort fee (27 hotels stating an amount, from $3 to $125)
-- **33** hotels state their resort fee policy (of 462 hotel websites with a detail read (7%))
+- **$37.50** median stated daily resort fee (28 hotels stating an amount, from $3 to $125)
+- **34** hotels state their resort fee policy (of 463 hotel websites with a detail read (7%))
 - **$250** median stated smoking fee (37 hotels, from $100 to $2000)
 - **$100** median stated security deposit (40 hotels, from $50 to $500)
 
 ## Key findings
 
-- 33 hotels in the Los Angeles area state a resort, destination or amenity fee policy on their own website: 27 state a daily amount and 6 say they charge no such fee.
-- The median stated fee is $35 a day, the middle half runs from $25 to $49 and the range is $3 to $125.
+- 34 hotels in the Los Angeles area state a resort, destination or amenity fee policy on their own website: 28 state a daily amount and 6 say they charge no such fee.
+- The median stated fee is $37.50 a day, the middle half runs from $25 to $49.50 and the range is $3 to $125.
 - 37 hotels state a fee for smoking in a room. The median is $250 and the highest is $2000.
 - 40 hotels state a security deposit or card hold. The median is $100.
 - Of the 355 hotels that mention Wi-Fi, 353 (99%) say it is free.
 
 ## How many LA hotels state a resort fee, and how much is it?
 
-Most hotel websites say nothing about a resort fee either way: of the 462 websites we have read at least one detail from, 33 do. That silence is not proof of no fee, since a fee can sit inside the booking flow where our crawler does not go.
+Most hotel websites say nothing about a resort fee either way: of the 463 websites we have read at least one detail from, 34 do. That silence is not proof of no fee, since a fee can sit inside the booking flow where our crawler does not go.
 
 California's SB 478 took effect on July 1, 2024 and makes it unlawful to advertise a price that leaves out mandatory fees other than government taxes.
 
@@ -31,8 +31,8 @@ The FTC's Rule on Unfair or Deceptive Fees took effect on May 12, 2025 and requi
 
 **What hotels that state a resort fee policy say**
 
-- A daily fee, amount stated: 27 of 33 (82%)
-- No resort fee: 6 of 33 (18%)
+- A daily fee, amount stated: 28 of 34 (82%)
+- No resort fee: 6 of 34 (18%)
 
 ## Which hotels state the highest resort fees?
 
@@ -51,23 +51,23 @@ Only values a person re-read on the hotel’s own page are named here.
 
 ## What do hotels say the resort fee covers?
 
-22 hotels list what their fee includes.
+23 hotels list what their fee includes.
 
 **Items hotels say their resort fee includes**
 
 | Item | Hotels listing it |
 | --- | ---: |
-| Wi-Fi | 18 of 22 (82%) |
-| Coffee | 15 of 22 (68%) |
-| Fitness center | 10 of 22 (45%) |
-| Yoga | 8 of 22 (36%) |
-| Bicycles | 7 of 22 (32%) |
-| Bottled water | 6 of 22 (27%) |
-| Beach gear | 5 of 22 (23%) |
-| Local calls | 2 of 22 (9%) |
-| Credit | 1 of 22 (5%) |
-| Newspaper | 1 of 22 (5%) |
-| Printing | 1 of 22 (5%) |
+| Wi-Fi | 19 of 23 (83%) |
+| Coffee | 15 of 23 (65%) |
+| Fitness center | 10 of 23 (43%) |
+| Bicycles | 8 of 23 (35%) |
+| Yoga | 8 of 23 (35%) |
+| Bottled water | 6 of 23 (26%) |
+| Beach gear | 5 of 23 (22%) |
+| Local calls | 2 of 23 (9%) |
+| Credit | 1 of 23 (4%) |
+| Newspaper | 1 of 23 (4%) |
+| Printing | 1 of 23 (4%) |
 
 ## What other fees do LA hotels state?
 
@@ -103,7 +103,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 462 of those websites so far. A website our crawler opened but found no such detail on is not among the 462, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 463 of those websites so far. A website our crawler opened but found no such detail on is not among the 463, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 
