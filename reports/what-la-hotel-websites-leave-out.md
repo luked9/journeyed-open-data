@@ -29,7 +29,7 @@ A low share does not mean hotels hide the detail on purpose. Many chain hotels k
 **Share of the 463 hotel websites with a detail read that state each one**
 
 - Free Wi-Fi or a Wi-Fi fee: 355 of 463 (77%)
-- Whether there is parking: 297 of 463 (64%)
+- Whether there is parking: 298 of 463 (64%)
 - What parking costs: 242 of 463 (52%)
 - Accessible rooms: 238 of 463 (51%)
 - Check-out time: 238 of 463 (51%)
@@ -56,7 +56,7 @@ Measured against all 2,602 hotels, including those with no website of their own 
 | Detail | Hotels stating it | Share of websites with a detail read | Share of all hotels |
 | --- | ---: | ---: | ---: |
 | Free Wi-Fi or a Wi-Fi fee | 355 | 77% | 14% |
-| Whether there is parking | 297 | 64% | 11% |
+| Whether there is parking | 298 | 64% | 11% |
 | What parking costs | 242 | 52% | 9% |
 | Accessible rooms | 238 | 51% | 9% |
 | Check-out time | 238 | 51% | 9% |

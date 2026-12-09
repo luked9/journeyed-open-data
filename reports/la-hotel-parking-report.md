@@ -23,7 +23,7 @@ Sample: 218 hotels that state a self-parking price, out of 463 hotel websites wi
 
 ## How many LA hotels say what parking costs?
 
-297 hotels say whether they have parking at all, and 290 of them say they do. Fewer go on to state the price: 218 hotels, or 47% of the 463 hotel websites we have read at least one detail from.
+298 hotels say whether they have parking at all, and 291 of them say they do. Fewer go on to state the price: 218 hotels, or 47% of the 463 hotel websites we have read at least one detail from.
 
 40 of the hotels we read say they have electric vehicle charging.
 
