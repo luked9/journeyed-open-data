@@ -4,7 +4,7 @@ Super Bowl LXI Hotel Parking and Fees Near SoFi Stadium. Published 2026-12-03. D
 
 Super Bowl LXI is at SoFi Stadium in Inglewood. Of 96 hotels within 3 miles of SoFi Stadium, 35 state what parking costs on their own website: 16 say self-parking is free and 17 state a self-parking price, from $15 to $85, with a median of $25. These are the hotels' stated daily prices, not event-night rates.
 
-Sample: 66 hotels within 5 miles of SoFi Stadium that state a parking or resort fee policy, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 66 hotels within 5 miles of SoFi Stadium that state a parking or resort fee policy, out of 465 hotel websites with a detail read and 2,602 hotels in the market.
 
 Disclosure: TownePlace Suites by Marriott Los Angeles LAX/Hawthorne and Courtyard by Marriott Los Angeles LAX/Hawthorne are owned by a company that is a paid Journeyed sponsor. Journeyed is a Cloute company. Hotels connected to our sponsor may get more frequent fact checks. The scoring formula is the same for every hotel, and sponsored placements are labeled.
 
@@ -138,7 +138,7 @@ Most prices were read by our crawler. Some hotel brands' websites block crawlers
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, by our crawler within each site's robots.txt or, where a brand's site blocks crawlers, by a person in a normal browser, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 465 of those websites so far. A website our crawler opened but found no such detail on is not among the 465, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 

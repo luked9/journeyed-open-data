@@ -1,22 +1,22 @@
-# Of 464 LA hotel websites that state any detail of the stay, 52% say what parking costs and 7% mention a resort fee
+# Of 465 LA hotel websites that state any detail of the stay, 52% say what parking costs and 7% mention a resort fee
 
 What LA Hotel Websites Leave Out. Published 2026-10-03. Data checked December 2026.
 
-On the websites of 464 hotels in the Los Angeles area our crawler could read at least one detail of the stay. We checked each for 18 basic details: 52% state what parking costs, 47% state a pet policy and 7% say anything about a resort fee.
+On the websites of 465 hotels in the Los Angeles area our crawler could read at least one detail of the stay. We checked each for 18 basic details: 52% state what parking costs, 47% state a pet policy and 7% say anything about a resort fee.
 
-Sample: 464 hotel websites with a detail read, out of 2,602 hotels in the market.
+Sample: 465 hotel websites with a detail read, out of 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **50%** state a check-in time (230 of 464 hotel websites with a detail read)
-- **52%** state what parking costs (242 of 464 hotel websites with a detail read)
-- **47%** state a pet policy (218 of 464 hotel websites with a detail read)
-- **7%** mention a resort fee, or say there is none (34 of 464 hotel websites with a detail read)
+- **49%** state a check-in time (230 of 465 hotel websites with a detail read)
+- **52%** state what parking costs (242 of 465 hotel websites with a detail read)
+- **47%** state a pet policy (219 of 465 hotel websites with a detail read)
+- **7%** mention a resort fee, or say there is none (34 of 465 hotel websites with a detail read)
 
 ## Key findings
 
 - Of 2,602 hotels in the Los Angeles area, 1,655 list their own website and 947 list none.
-- We have read at least one detail about the stay from 464 hotel websites. The figures below are shares of those 464, not of every hotel website: sites where our crawler found no detail at all are not counted, so the true shares are lower.
+- We have read at least one detail about the stay from 465 hotel websites. The figures below are shares of those 465, not of every hotel website: sites where our crawler found no detail at all are not counted, so the true shares are lower.
 - Most often stated: free Wi-Fi or a Wi-Fi fee (77%), whether there is parking (64%), what parking costs (52%).
 - Least often stated: security deposit (9%), resort fee, or that there is none (7%), airport shuttle (4%).
 
@@ -26,26 +26,26 @@ These are the questions travelers ask before booking. A hotel is counted for a d
 
 A low share does not mean hotels hide the detail on purpose. Many chain hotels keep it inside a booking widget, and many small motels have a one-page site. Either way a traveler, or an AI assistant answering for one, cannot read it there.
 
-**Share of the 464 hotel websites with a detail read that state each one**
+**Share of the 465 hotel websites with a detail read that state each one**
 
-- Free Wi-Fi or a Wi-Fi fee: 355 of 464 (77%)
-- Whether there is parking: 298 of 464 (64%)
-- What parking costs: 242 of 464 (52%)
-- Check-out time: 239 of 464 (52%)
-- Accessible rooms: 238 of 464 (51%)
-- Check-in time: 230 of 464 (50%)
-- Pet policy: 218 of 464 (47%)
-- Pool: 184 of 464 (40%)
-- Smoking policy: 134 of 464 (29%)
-- Fitness room: 130 of 464 (28%)
-- Breakfast: 106 of 464 (23%)
-- Number of rooms: 81 of 464 (17%)
-- Pet fee: 50 of 464 (11%)
-- Minimum age to check in: 42 of 464 (9%)
-- Electric vehicle charging: 41 of 464 (9%)
-- Security deposit: 41 of 464 (9%)
-- Resort fee, or that there is none: 34 of 464 (7%)
-- Airport shuttle: 19 of 464 (4%)
+- Free Wi-Fi or a Wi-Fi fee: 356 of 465 (77%)
+- Whether there is parking: 298 of 465 (64%)
+- What parking costs: 242 of 465 (52%)
+- Check-out time: 239 of 465 (51%)
+- Accessible rooms: 238 of 465 (51%)
+- Check-in time: 230 of 465 (49%)
+- Pet policy: 219 of 465 (47%)
+- Pool: 185 of 465 (40%)
+- Smoking policy: 134 of 465 (29%)
+- Fitness room: 130 of 465 (28%)
+- Breakfast: 106 of 465 (23%)
+- Number of rooms: 81 of 465 (17%)
+- Pet fee: 50 of 465 (11%)
+- Minimum age to check in: 42 of 465 (9%)
+- Electric vehicle charging: 41 of 465 (9%)
+- Security deposit: 41 of 465 (9%)
+- Resort fee, or that there is none: 34 of 465 (7%)
+- Airport shuttle: 19 of 465 (4%)
 
 ## How does that look across every hotel in the market?
 
@@ -55,14 +55,14 @@ Measured against all 2,602 hotels, including those with no website of their own 
 
 | Detail | Hotels stating it | Share of websites with a detail read | Share of all hotels |
 | --- | ---: | ---: | ---: |
-| Free Wi-Fi or a Wi-Fi fee | 355 | 77% | 14% |
+| Free Wi-Fi or a Wi-Fi fee | 356 | 77% | 14% |
 | Whether there is parking | 298 | 64% | 11% |
 | What parking costs | 242 | 52% | 9% |
-| Check-out time | 239 | 52% | 9% |
+| Check-out time | 239 | 51% | 9% |
 | Accessible rooms | 238 | 51% | 9% |
-| Check-in time | 230 | 50% | 9% |
-| Pet policy | 218 | 47% | 8% |
-| Pool | 184 | 40% | 7% |
+| Check-in time | 230 | 49% | 9% |
+| Pet policy | 219 | 47% | 8% |
+| Pool | 185 | 40% | 7% |
 | Smoking policy | 134 | 29% | 5% |
 | Fitness room | 130 | 28% | 5% |
 | Breakfast | 106 | 23% | 4% |
@@ -74,7 +74,7 @@ Measured against all 2,602 hotels, including those with no website of their own 
 | Resort fee, or that there is none | 34 | 7% | 1% |
 | Airport shuttle | 19 | 4% | 1% |
 
-Websites with at least one detail read: 464. All hotels: 2,602.
+Websites with at least one detail read: 465. All hotels: 2,602.
 
 Also asked as: What fees do Los Angeles hotels not tell you about? · What hidden fees do Los Angeles hotels charge? · What percentage of hotel websites list parking prices?
 
@@ -95,7 +95,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 465 of those websites so far. A website our crawler opened but found no such detail on is not among the 465, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 

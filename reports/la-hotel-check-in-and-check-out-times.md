@@ -4,7 +4,7 @@ Check-in and Check-out Times at LA Hotels. Published 2026-10-03. Data checked De
 
 Of 230 hotels in the Los Angeles area that state a check-in time on their own website, 55% say 3 PM, and 27% make guests wait until 4 PM or later.
 
-Sample: 230 hotels that state a check-in time, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 230 hotels that state a check-in time, out of 465 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
@@ -23,7 +23,7 @@ Sample: 230 hotels that state a check-in time, out of 464 hotel websites with a 
 
 ## What time is check-in at LA hotels?
 
-Of the 464 hotel websites we have read at least one detail from, 230 (50%) state a check-in time.
+Of the 465 hotel websites we have read at least one detail from, 230 (49%) state a check-in time.
 
 **Stated check-in times**
 
@@ -40,7 +40,7 @@ Of the 464 hotel websites we have read at least one detail from, 230 (50%) state
 
 ## What time is check-out at LA hotels?
 
-Of the 464 hotel websites we have read at least one detail from, 239 (52%) state a check-out time.
+Of the 465 hotel websites we have read at least one detail from, 239 (51%) state a check-out time.
 
 **Stated check-out times**
 
@@ -77,7 +77,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 465 of those websites so far. A website our crawler opened but found no such detail on is not among the 465, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 
