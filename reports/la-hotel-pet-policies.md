@@ -2,34 +2,34 @@
 
 Pet Policies Across LA Hotels. Published 2026-10-03. Data checked December 2026.
 
-Of 215 hotels in the Los Angeles area that state a pet policy on their own website, 92 allow pets, 99 do not, and 24 take service animals only. The median stated pet fee is $100.
+Of 216 hotels in the Los Angeles area that state a pet policy on their own website, 93 allow pets, 99 do not, and 24 take service animals only. The median stated pet fee is $100.
 
-Sample: 215 hotels that state a pet policy, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 216 hotels that state a pet policy, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **43%** allow pets (92 of 215 hotels that state a pet policy)
-- **$100** median stated pet fee (50 hotels stating a fee, from $25 to $350)
+- **43%** allow pets (93 of 216 hotels that state a pet policy)
+- **$100** median stated pet fee (51 hotels stating a fee, from $25 to $350)
 - **40 lb** median stated weight limit (40 hotels stating a limit)
 - **83%** of stated limits allow two pets per room (35 of 42 hotels stating a limit)
 
 ## Key findings
 
-- Of the 2,602 hotels in the Los Angeles area, 215 (8%) state a pet policy on their own website.
-- Of those 215, 92 (43%) allow pets, 99 (46%) do not, and 24 (11%) say service animals only.
-- 50 hotels state a pet fee. The median is $100, the middle half runs from $50 to $150 and the range is $25 to $350.
-- Of the 47 hotels that say how the fee is charged, 32 (68%) charge it once per stay and 15 charge it per night.
+- Of the 2,602 hotels in the Los Angeles area, 216 (8%) state a pet policy on their own website.
+- Of those 216, 93 (43%) allow pets, 99 (46%) do not, and 24 (11%) say service animals only.
+- 51 hotels state a pet fee. The median is $100, the middle half runs from $50 to $150 and the range is $25 to $350.
+- Of the 48 hotels that say how the fee is charged, 32 (67%) charge it once per stay and 16 charge it per night.
 - 40 hotels state a weight limit. The median is 40 pounds and the range is 15 to 100 pounds.
 
 ## How many LA hotels allow pets?
 
-Fewer than half of the hotel websites we could read state a pet policy: 215 of the 464 hotel websites we have read at least one detail from state one.
+Fewer than half of the hotel websites we could read state a pet policy: 216 of the 464 hotel websites we have read at least one detail from state one.
 
 **What hotels that state a pet policy say**
 
-- Pets allowed: 92 of 215 (43%)
-- No pets: 99 of 215 (46%)
-- Service animals only: 24 of 215 (11%)
+- Pets allowed: 93 of 216 (43%)
+- No pets: 99 of 216 (46%)
+- Service animals only: 24 of 216 (11%)
 
 ## Which areas have the most hotels that say pets are welcome?
 
@@ -39,7 +39,7 @@ Counts are of hotels that state a policy, so an area with few hotel websites rea
 
 | Area | Hotels stating a policy | Allow pets | No pets or service animals only |
 | --- | ---: | ---: | ---: |
-| Anaheim | 17 | 1 of 17 (6%) | 16 |
+| Anaheim | 18 | 2 of 18 (11%) | 16 |
 | Santa Monica | 17 | 9 of 17 (53%) | 8 |
 | Downtown Los Angeles | 11 | 8 of 11 (73%) | 3 |
 | Hollywood | 11 | 4 of 11 (36%) | 7 |

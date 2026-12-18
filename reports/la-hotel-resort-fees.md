@@ -11,14 +11,14 @@ Sample: 34 hotels that state a resort fee policy, out of 464 hotel websites with
 - **$37.50** median stated daily resort fee (28 hotels stating an amount, from $3 to $125)
 - **34** hotels state their resort fee policy (of 464 hotel websites with a detail read (7%))
 - **$250** median stated smoking fee (38 hotels, from $30 to $2000)
-- **$100** median stated security deposit (39 hotels, from $50 to $500)
+- **$100** median stated security deposit (40 hotels, from $50 to $500)
 
 ## Key findings
 
 - 34 hotels in the Los Angeles area state a resort, destination or amenity fee policy on their own website: 28 state a daily amount and 6 say they charge no such fee.
 - The median stated fee is $37.50 a day, the middle half runs from $25 to $49.50 and the range is $3 to $125.
 - 38 hotels state a fee for smoking in a room. The median is $250 and the highest is $2000.
-- 39 hotels state a security deposit or card hold. The median is $100.
+- 40 hotels state a security deposit or card hold. The median is $100.
 - Of the 355 hotels that mention Wi-Fi, 353 (99%) say it is free.
 
 ## How many LA hotels state a resort fee, and how much is it?
@@ -78,7 +78,7 @@ These are the other charges hotels put in writing on their own websites.
 | Fee | Hotels stating an amount | Median | Range |
 | --- | ---: | ---: | ---: |
 | Smoking in a room | 38 | $250 | $30 to $2000 |
-| Security deposit or card hold | 39 | $100 | $50 to $500 |
+| Security deposit or card hold | 40 | $100 | $50 to $500 |
 | Early check-in | 9 | $50 | $20 to $99 |
 | Late check-out | 10 | $47.50 | $15 to $99 |
 

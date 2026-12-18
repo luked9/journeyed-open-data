@@ -2,36 +2,36 @@
 
 The LA Hotel Parking Report. Published 2026-10-03. Data checked December 2026.
 
-Of 216 hotels in the Los Angeles area that state a self-parking price on their own website, 155 say it is free. Where a price is charged, the median stated price is $30.
+Of 217 hotels in the Los Angeles area that state a self-parking price on their own website, 156 say it is free. Where a price is charged, the median stated price is $30.
 
-Sample: 216 hotels that state a self-parking price, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 217 hotels that state a self-parking price, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **72%** say self-parking is free (155 of 216 hotels that state a self-parking price)
-- **$30** median stated self-parking price where one is charged (51 hotels stating a price, from $10 to $85)
+- **72%** say self-parking is free (156 of 217 hotels that state a self-parking price)
+- **$30** median stated self-parking price where one is charged (50 hotels stating a price, from $10 to $85)
 - **$60.50** median stated valet price (33 hotels stating a valet price, from $25 to $85)
-- **8%** of all hotels state a self-parking price (216 of 2,602 hotels in the market)
+- **8%** of all hotels state a self-parking price (217 of 2,602 hotels in the market)
 
 ## Key findings
 
-- Of the 2,602 hotels in the Los Angeles area, 216 (8%) state a self-parking price on their own website in a form software can read.
-- Of those 216, 155 (72%) say self-parking is free.
-- 51 hotels state a price for self-parking. The median is $30, the middle half runs from $22 to $40 and the full range is $10 to $85.
+- Of the 2,602 hotels in the Los Angeles area, 217 (8%) state a self-parking price on their own website in a form software can read.
+- Of those 217, 156 (72%) say self-parking is free.
+- 50 hotels state a price for self-parking. The median is $30, the middle half runs from $22 to $40 and the full range is $10 to $85.
 - 33 hotels state a valet price. The median is $60.50 and the range is $25 to $85.
-- 10 hotels say parking costs money without stating the price.
+- 11 hotels say parking costs money without stating the price.
 
 ## How many LA hotels say what parking costs?
 
-297 hotels say whether they have parking at all, and 290 of them say they do. Fewer go on to state the price: 216 hotels, or 47% of the 464 hotel websites we have read at least one detail from.
+298 hotels say whether they have parking at all, and 291 of them say they do. Fewer go on to state the price: 217 hotels, or 47% of the 464 hotel websites we have read at least one detail from.
 
-38 of the hotels we read say they have electric vehicle charging.
+39 of the hotels we read say they have electric vehicle charging.
 
 **What hotels that state a self-parking price say**
 
-- Free: 155 of 216 (72%)
-- A stated price: 51 of 216 (24%)
-- Paid, price not stated: 10 of 216 (5%)
+- Free: 156 of 217 (72%)
+- A stated price: 50 of 217 (23%)
+- Paid, price not stated: 11 of 217 (5%)
 
 ## Where is hotel parking free, and where does it cost the most?
 

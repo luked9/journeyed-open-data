@@ -54,7 +54,7 @@ For event nights the practical questions are whether the hotel charges for parki
 
 | Venue | Hotels | State a parking price | Say parking is free | Median charge | Say breakfast is free |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Crypto.com Arena | 215 | 11 | 3 | $42.50 | 6 |
+| Crypto.com Arena | 215 | 11 | 3 | $45 | 6 |
 | Dodger Stadium | 174 | 7 | 3 |  | 6 |
 | Angel Stadium | 169 | 19 | 10 | $27 | 15 |
 | Hollywood Bowl | 169 | 18 | 9 | $23.50 | 5 |
