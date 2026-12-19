@@ -38,7 +38,7 @@ A low share does not mean hotels hide the detail on purpose. Many chain hotels k
 - Pool: 187 of 464 (40%)
 - Smoking policy: 134 of 464 (29%)
 - Fitness room: 130 of 464 (28%)
-- Breakfast: 106 of 464 (23%)
+- Breakfast: 105 of 464 (23%)
 - Number of rooms: 81 of 464 (17%)
 - Pet fee: 51 of 464 (11%)
 - Minimum age to check in: 43 of 464 (9%)
@@ -65,7 +65,7 @@ Measured against all 2,602 hotels, including those with no website of their own 
 | Pool | 187 | 40% | 7% |
 | Smoking policy | 134 | 29% | 5% |
 | Fitness room | 130 | 28% | 5% |
-| Breakfast | 106 | 23% | 4% |
+| Breakfast | 105 | 23% | 4% |
 | Number of rooms | 81 | 17% | 3% |
 | Pet fee | 51 | 11% | 2% |
 | Minimum age to check in | 43 | 9% | 2% |

@@ -9,7 +9,7 @@ Pet policy,pets.allowed,216,464,0.466,2602,0.083
 Pool,pool,187,464,0.403,2602,0.072
 Smoking policy,smokeFree,134,464,0.289,2602,0.051
 Fitness room,fitness,130,464,0.28,2602,0.05
-Breakfast,breakfast,106,464,0.228,2602,0.041
+Breakfast,breakfast,105,464,0.226,2602,0.04
 Number of rooms,rooms.count,81,464,0.175,2602,0.031
 Pet fee,pets.fee,51,464,0.11,2602,0.02
 Minimum age to check in,checkin.minAge,43,464,0.093,2602,0.017
