@@ -1,19 +1,19 @@
 detail,fact_keys,hotels_stating,websites_with_a_detail_read,share_of_websites_with_a_detail_read,all_hotels,share_of_all_hotels
-Free Wi-Fi or a Wi-Fi fee,wifi.free,355,464,0.765,2602,0.136
-Whether there is parking,parking.available,298,464,0.642,2602,0.115
-What parking costs,parking.fee valet.fee,241,464,0.519,2602,0.093
-Check-out time,checkout.time,240,464,0.517,2602,0.092
-Accessible rooms,accessibility.accessibleRooms,238,464,0.513,2602,0.091
-Check-in time,checkin.time,231,464,0.498,2602,0.089
-Pet policy,pets.allowed,216,464,0.466,2602,0.083
-Pool,pool,187,464,0.403,2602,0.072
-Smoking policy,smokeFree,134,464,0.289,2602,0.051
-Fitness room,fitness,130,464,0.28,2602,0.05
-Breakfast,breakfast,105,464,0.226,2602,0.04
-Number of rooms,rooms.count,81,464,0.175,2602,0.031
-Pet fee,pets.fee,51,464,0.11,2602,0.02
-Minimum age to check in,checkin.minAge,43,464,0.093,2602,0.017
-Electric vehicle charging,evCharging,40,464,0.086,2602,0.015
-Security deposit,deposit,40,464,0.086,2602,0.015
-"Resort fee, or that there is none",resortFee,34,464,0.073,2602,0.013
-Airport shuttle,shuttle,19,464,0.041,2602,0.007
+Free Wi-Fi or a Wi-Fi fee,wifi.free,354,463,0.765,2602,0.136
+Whether there is parking,parking.available,298,463,0.644,2602,0.115
+What parking costs,parking.fee valet.fee,240,463,0.518,2602,0.092
+Check-out time,checkout.time,239,463,0.516,2602,0.092
+Accessible rooms,accessibility.accessibleRooms,238,463,0.514,2602,0.091
+Check-in time,checkin.time,230,463,0.497,2602,0.088
+Pet policy,pets.allowed,217,463,0.469,2602,0.083
+Pool,pool,186,463,0.402,2602,0.071
+Smoking policy,smokeFree,133,463,0.287,2602,0.051
+Fitness room,fitness,130,463,0.281,2602,0.05
+Breakfast,breakfast,105,463,0.227,2602,0.04
+Number of rooms,rooms.count,78,463,0.168,2602,0.03
+Pet fee,pets.fee,51,463,0.11,2602,0.02
+Minimum age to check in,checkin.minAge,42,463,0.091,2602,0.016
+Electric vehicle charging,evCharging,40,463,0.086,2602,0.015
+Security deposit,deposit,39,463,0.084,2602,0.015
+"Resort fee, or that there is none",resortFee,34,463,0.073,2602,0.013
+Airport shuttle,shuttle,19,463,0.041,2602,0.007
