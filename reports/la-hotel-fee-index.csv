@@ -234,8 +234,8 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Lido House Autograph Collection,https://journeyed.org/hotel/lido-house-autograph-collection-newport-beach-d88697/,Newport Beach,pets.fee,150,USD,https://www.lidohousehotel.com/faq,2026-12-18
 2026-12,Lido House Autograph Collection,https://journeyed.org/hotel/lido-house-autograph-collection-newport-beach-d88697/,Newport Beach,pets.feePeriod,per-stay,,https://www.lidohousehotel.com/faq,2026-12-18
 2026-12,Lincoln Motel,https://journeyed.org/hotel/lincoln-motel-pasadena-76befb/,Pasadena,parking.fee,0,USD,https://www.lincolnmotelpasadena.com/amenities/,2026-12-18
-2026-12,Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,parking.fee,25,USD,https://www.littleinnbythebay.com/amenities-services/,2026-12-01
-2026-12,Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,deposit,200,USD,https://www.littleinnbythebay.com/rooms-suites/,2026-12-01
+2026-12,Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,parking.fee,25,USD,https://www.littleinnbythebay.com/amenities-services/,2026-12-25
+2026-12,Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,deposit,200,USD,https://www.littleinnbythebay.com/rooms-suites/,2026-12-25
 2026-12,Los Angeles Inn and Suites,https://journeyed.org/hotel/los-angeles-inn-and-suites-los-angeles-8ac74c/,Los Angeles (other areas),parking.fee,0,USD,https://www.losangelesinnlax.com/cheap-motel-la-area/,2026-12-21
 2026-12,Magnolia Tree Hotel,https://journeyed.org/hotel/magnolia-tree-hotel-anaheim-7f5868/,Anaheim,parking.fee,10,USD,https://www.magnoliatreehotel.com/amenities-services/,2026-12-21
 2026-12,Malibu Country Inn,https://journeyed.org/hotel/malibu-country-inn-malibu-782672/,Malibu,pets.feePeriod,per-stay,,https://www.malibucountryinn.com/policies1,2026-12-19
@@ -255,7 +255,7 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Motel Moonlight,https://journeyed.org/hotel/motel-moonlight-anaheim-ca0a41/,Anaheim,parking.fee,0,USD,https://www.moonlightmotelanaheim.com/overview,2026-10-11
 2026-12,My Sunshine Hotel,https://journeyed.org/hotel/my-sunshine-hotel-los-angeles-2a4b49/,Downtown Los Angeles,parking.fee,0,USD,https://www.mysunshinehotella.us/amenities.html,2026-12-21
 2026-12,Newport Bay Inn,https://journeyed.org/hotel/newport-bay-inn-costa-mesa-6fe5ce/,Costa Mesa,parking.fee,0,USD,https://www.newportbayinncostamesa.us/amenities.html,2026-12-18
-2026-12,Newport Channel Inn,https://journeyed.org/hotel/newport-channel-inn-newport-beach-2c9c6d/,Newport Beach,parking.fee,0,USD,https://www.newportchannelinn.com/guestrooms.htm,2026-12-22
+2026-12,Newport Channel Inn,https://journeyed.org/hotel/newport-channel-inn-newport-beach-2c9c6d/,Newport Beach,parking.fee,0,USD,https://www.newportchannelinn.com/guestrooms.htm,2026-12-25
 2026-12,Nisei Inn,https://journeyed.org/hotel/nisei-inn-gardena-209ab6/,Gardena,parking.fee,0,USD,https://www.niseiinngardena.com/amenities.html,2026-12-18
 2026-12,Nite Inn at Universal City,https://journeyed.org/hotel/nite-inn-at-universal-city-studio-city-110c7a/,Studio City,smoking.fee,200,USD,https://www.niteinnuniversal.com/about,2026-12-18
 2026-12,OC Hotel Costa Mesa,https://journeyed.org/hotel/oc-hotel-costa-mesa-costa-mesa-a5a2cb/,Costa Mesa,parking.fee,0,USD,https://www.ochotelcostamesa.com/best-hotel-costa-mesa/,2026-12-18
