@@ -2,28 +2,28 @@
 
 Check-in and Check-out Times at LA Hotels. Published 2026-10-03. Data checked December 2026.
 
-Of 230 hotels in the Los Angeles area that state a check-in time on their own website, 55% say 3 PM, and 28% make guests wait until 4 PM or later.
+Of 231 hotels in the Los Angeles area that state a check-in time on their own website, 55% say 3 PM, and 28% make guests wait until 4 PM or later.
 
-Sample: 230 hotels that state a check-in time, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 231 hotels that state a check-in time, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **3 PM** most common check-in time (126 of 230 hotels stating one (55%))
-- **11 AM** most common check-out time (195 of 239 hotels stating one (82%))
-- **28%** check in at 4 PM or later (64 of 230 hotels stating a check-in time)
-- **14%** let guests stay until noon or later (33 of 239 hotels stating a check-out time)
+- **3 PM** most common check-in time (126 of 231 hotels stating one (55%))
+- **11 AM** most common check-out time (196 of 241 hotels stating one (81%))
+- **28%** check in at 4 PM or later (65 of 231 hotels stating a check-in time)
+- **14%** let guests stay until noon or later (34 of 241 hotels stating a check-out time)
 
 ## Key findings
 
-- Of the 230 hotels that state a check-in time, 126 (55%) say 3 PM.
-- 64 (28%) start check-in at 4 PM or later.
-- Of the 239 hotels that state a check-out time, 195 (82%) say 11 AM.
-- 33 (14%) give guests until noon or later.
+- Of the 231 hotels that state a check-in time, 126 (55%) say 3 PM.
+- 65 (28%) start check-in at 4 PM or later.
+- Of the 241 hotels that state a check-out time, 196 (81%) say 11 AM.
+- 34 (14%) give guests until noon or later.
 - 42 hotels state a minimum age to check in: 24 say 18 and 18 say 21 or older.
 
 ## What time is check-in at LA hotels?
 
-Of the 463 hotel websites we have read at least one detail from, 230 (50%) state a check-in time.
+Of the 463 hotel websites we have read at least one detail from, 231 (50%) state a check-in time.
 
 **Stated check-in times**
 
@@ -35,22 +35,22 @@ Of the 463 hotel websites we have read at least one detail from, 230 (50%) state
 | 2 PM | 31 | 13% |
 | 3 PM | 126 | 55% |
 | 3:30 PM | 1 | 0% |
-| 4 PM | 63 | 27% |
+| 4 PM | 64 | 28% |
 | 5 PM | 1 | 0% |
 
 ## What time is check-out at LA hotels?
 
-Of the 463 hotel websites we have read at least one detail from, 239 (52%) state a check-out time.
+Of the 463 hotel websites we have read at least one detail from, 241 (52%) state a check-out time.
 
 **Stated check-out times**
 
 | Time | Hotels | Share |
 | --- | ---: | ---: |
-| 10 AM | 6 | 3% |
+| 10 AM | 6 | 2% |
 | 10:30 AM | 2 | 1% |
-| 11 AM | 195 | 82% |
+| 11 AM | 196 | 81% |
 | 11:30 AM | 3 | 1% |
-| 12 PM | 33 | 14% |
+| 12 PM | 34 | 14% |
 
 ## What do early check-in and late check-out cost?
 

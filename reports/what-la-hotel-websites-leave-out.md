@@ -8,7 +8,7 @@ Sample: 463 hotel websites with a detail read, out of 2,602 hotels in the market
 
 ## Headline numbers
 
-- **50%** state a check-in time (230 of 463 hotel websites with a detail read)
+- **50%** state a check-in time (231 of 463 hotel websites with a detail read)
 - **52%** state what parking costs (240 of 463 hotel websites with a detail read)
 - **47%** state a pet policy (217 of 463 hotel websites with a detail read)
 - **7%** mention a resort fee, or say there is none (34 of 463 hotel websites with a detail read)
@@ -17,7 +17,7 @@ Sample: 463 hotel websites with a detail read, out of 2,602 hotels in the market
 
 - Of 2,602 hotels in the Los Angeles area, 1,655 list their own website and 947 list none.
 - We have read at least one detail about the stay from 463 hotel websites. The figures below are shares of those 463, not of every hotel website: sites where our crawler found no detail at all are not counted, so the true shares are lower.
-- Most often stated: free Wi-Fi or a Wi-Fi fee (76%), whether there is parking (64%), what parking costs (52%).
+- Most often stated: free Wi-Fi or a Wi-Fi fee (76%), whether there is parking (64%), check-out time (52%).
 - Least often stated: security deposit (8%), resort fee, or that there is none (7%), airport shuttle (4%).
 
 ## Which basic details do LA hotel websites state?
@@ -30,15 +30,15 @@ A low share does not mean hotels hide the detail on purpose. Many chain hotels k
 
 - Free Wi-Fi or a Wi-Fi fee: 354 of 463 (76%)
 - Whether there is parking: 297 of 463 (64%)
+- Check-out time: 241 of 463 (52%)
 - What parking costs: 240 of 463 (52%)
-- Check-out time: 239 of 463 (52%)
 - Accessible rooms: 238 of 463 (51%)
-- Check-in time: 230 of 463 (50%)
+- Check-in time: 231 of 463 (50%)
 - Pet policy: 217 of 463 (47%)
 - Pool: 186 of 463 (40%)
 - Smoking policy: 133 of 463 (29%)
 - Fitness room: 130 of 463 (28%)
-- Breakfast: 105 of 463 (23%)
+- Breakfast: 106 of 463 (23%)
 - Number of rooms: 78 of 463 (17%)
 - Pet fee: 51 of 463 (11%)
 - Minimum age to check in: 42 of 463 (9%)
@@ -57,15 +57,15 @@ Measured against all 2,602 hotels, including those with no website of their own 
 | --- | ---: | ---: | ---: |
 | Free Wi-Fi or a Wi-Fi fee | 354 | 76% | 14% |
 | Whether there is parking | 297 | 64% | 11% |
+| Check-out time | 241 | 52% | 9% |
 | What parking costs | 240 | 52% | 9% |
-| Check-out time | 239 | 52% | 9% |
 | Accessible rooms | 238 | 51% | 9% |
-| Check-in time | 230 | 50% | 9% |
+| Check-in time | 231 | 50% | 9% |
 | Pet policy | 217 | 47% | 8% |
 | Pool | 186 | 40% | 7% |
 | Smoking policy | 133 | 29% | 5% |
 | Fitness room | 130 | 28% | 5% |
-| Breakfast | 105 | 23% | 4% |
+| Breakfast | 106 | 23% | 4% |
 | Number of rooms | 78 | 17% | 3% |
 | Pet fee | 51 | 11% | 2% |
 | Minimum age to check in | 42 | 9% | 2% |

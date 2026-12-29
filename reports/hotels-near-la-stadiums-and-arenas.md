@@ -11,7 +11,7 @@ Sample: 1,475 hotel and venue pairs within 3 miles, out of 463 hotel websites wi
 - **96** hotels within 3 miles of SoFi Stadium (14 within 1 mile, 241 within 5 miles)
 - **215** hotels within 3 miles of Crypto.com Arena, the most of any venue (73 within 1 mile)
 - **26** hotels within 3 miles of Rose Bowl Stadium, the fewest (1 within 1 mile, 64 within 5 miles)
-- **10%** of hotels within 3 miles of a venue state a parking price (150 of 1,475 hotel and venue pairs)
+- **10%** of hotels within 3 miles of a venue state a parking price (151 of 1,475 hotel and venue pairs)
 
 ## Key findings
 
@@ -19,7 +19,7 @@ Sample: 1,475 hotel and venue pairs within 3 miles, out of 463 hotel websites wi
 - Dodger Stadium: 174 hotels within 3 miles, 7 within 1 mile and 298 within 5 miles.
 - Angel Stadium: 169 hotels within 3 miles, 10 within 1 mile and 221 within 5 miles.
 - Hollywood Bowl: 169 hotels within 3 miles, 53 within 1 mile and 325 within 5 miles.
-- Across all 12 venues there are 1,475 hotel and venue pairs within 3 miles, and in 150 of them (10%) the hotel states a self-parking price on its own website.
+- Across all 12 venues there are 1,475 hotel and venue pairs within 3 miles, and in 151 of them (10%) the hotel states a self-parking price on its own website.
 
 ## How many hotels are near each LA stadium and arena?
 
@@ -57,7 +57,7 @@ For event nights the practical questions are whether the hotel charges for parki
 | Crypto.com Arena | 215 | 10 | 3 | $45 | 6 |
 | Dodger Stadium | 174 | 7 | 3 |  | 6 |
 | Angel Stadium | 169 | 19 | 10 | $27 | 15 |
-| Hollywood Bowl | 169 | 18 | 9 | $23.50 | 5 |
+| Hollywood Bowl | 169 | 19 | 10 | $23.50 | 5 |
 | Honda Center | 163 | 19 | 10 | $27 | 15 |
 | Los Angeles Memorial Coliseum | 122 | 6 | 3 |  | 2 |
 | Toyota Sports Performance Center | 113 | 17 | 12 |  | 5 |

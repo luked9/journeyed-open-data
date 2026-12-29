@@ -2,7 +2,7 @@
 
 The Journeyed LA Hotel Fee Index. Published 2026-10-14. Data checked December 2026.
 
-A monthly index of the fees hotels in the Los Angeles area state on their own websites. December 2026 edition: 216 hotels state a self-parking price and 156 (72%) say it is free, with a median charge of $30 a night where one is charged. 29 hotels state a resort or destination fee amount, median $35 a night. 51 state a pet fee, median $100.
+A monthly index of the fees hotels in the Los Angeles area state on their own websites. December 2026 edition: 217 hotels state a self-parking price and 157 (72%) say it is free, with a median charge of $30 a night where one is charged. 29 hotels state a resort or destination fee amount, median $35 a night. 51 state a pet fee, median $100.
 
 Sample: 286 hotels that state at least one fee, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
 
@@ -11,7 +11,7 @@ Edition: December 2026 (data checked through December 2026). Next edition: first
 ## Headline numbers
 
 - **$30** median stated self-parking charge per night, where one is charged (50 hotels stating a charge, from $10 to $85)
-- **72%** of hotels that state a self-parking price say it is free (156 of 216 hotels stating a self-parking price)
+- **72%** of hotels that state a self-parking price say it is free (157 of 217 hotels stating a self-parking price)
 - **$35** median stated resort or destination fee per night (29 hotels stating an amount, from $3 to $125)
 - **7%** of hotel websites read state a resort fee policy, or that there is none (34 of 463 hotel websites with a detail read)
 - **$100** median stated pet fee (51 hotels stating a fee, from $25 to $350)
@@ -20,7 +20,7 @@ Edition: December 2026 (data checked through December 2026). Next edition: first
 ## Key findings
 
 - 286 hotels in the Los Angeles area state at least one fee in this index on their own website, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
-- Self-parking: 216 hotels state a price, 156 (72%) say it is free, and the 50 that state a charge have a median of $30 a night, the middle half from $22 to $40, range $10 to $85.
+- Self-parking: 217 hotels state a price, 157 (72%) say it is free, and the 50 that state a charge have a median of $30 a night, the middle half from $22 to $40, range $10 to $85.
 - Valet: 33 hotels state a charge, median $60.50 a night, range $25 to $85.
 - Resort, destination or amenity fee: 34 hotels state a policy, 5 say there is none, and the 29 that state an amount have a median of $35 a night, range $3 to $125.
 - Pet fee: 51 hotels state an amount, median $100, range $25 to $350.
@@ -38,7 +38,7 @@ The FTC's Rule on Unfair or Deceptive Fees took effect on May 12, 2025 and requi
 
 | Fee | Hotels stating a policy | Say it is free or none | State an amount | Median | Range |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Self-parking, per night | 216 | 156 say free | 50 | $30 | $10 to $85 |
+| Self-parking, per night | 217 | 157 say free | 50 | $30 | $10 to $85 |
 | Valet parking, per night | 33 | 0 say free | 33 | $60.50 | $25 to $85 |
 | Resort, destination or amenity fee, per night | 34 | 5 say none | 29 | $35 | $3 to $125 |
 | Pet fee, per stay or per night as stated | 51 | 0 say none | 51 | $100 | $25 to $350 |
@@ -59,7 +59,7 @@ The same counts for nine areas. An area with fewer than 5 hotels stating a fee i
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Downtown | 5 | 1 of 5 (20%) | too few to report | too few to report |  |
 | Hollywood | 11 | 5 of 11 (45%) | $21 | too few to report |  |
-| West Hollywood | 7 | 3 of 7 (43%) | too few to report | 6 | $40 |
+| West Hollywood | 8 | 4 of 8 (50%) | too few to report | 6 | $40 |
 | Santa Monica | 8 | 3 of 8 (38%) | too few to report | 6 | $37.50 |
 | LAX area | 16 | 12 of 16 (75%) | too few to report | too few to report |  |
 | Anaheim | 22 | 13 of 22 (59%) | $27 | too few to report |  |
