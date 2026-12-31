@@ -97,14 +97,14 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Galaxy Inn,https://journeyed.org/hotel/galaxy-inn-culver-city-9d76e6/,Culver City,parking.fee,0,USD,https://www.galaxyinnla.us/amenities.html,2026-12-31
 2026-12,Garden Inn San Gabriel,https://journeyed.org/hotel/garden-inn-san-gabriel-san-gabriel-3f14d6/,San Gabriel,parking.fee,0,USD,https://gardeninnsangabriel.com/amenities.html,2026-12-31
 2026-12,Garden Suite Hotel,https://journeyed.org/hotel/garden-suite-hotel-los-angeles-dafedd/,Koreatown,parking.fee,paid,USD,https://gardensuitehotel.com/,2026-12-31
-2026-12,Garey Motel Pomona,https://journeyed.org/hotel/garey-motel-pomona-pomona-300d55/,Pomona,parking.fee,0,USD,https://www.gareymotelpomona.com/amenities-services/,2026-12-19
+2026-12,Garey Motel Pomona,https://journeyed.org/hotel/garey-motel-pomona-pomona-300d55/,Pomona,parking.fee,0,USD,https://www.gareymotelpomona.com/amenities-services/,2026-12-31
 2026-12,Geneva Motel,https://journeyed.org/hotel/geneva-motel-inglewood-455aa6/,Inglewood,parking.fee,0,USD,https://www.genevainnlax.com/amenities/,2026-12-31
 2026-12,Glendale Express Hotel,https://journeyed.org/hotel/glendale-express-hotel-glendale-569f37/,Glendale,parking.fee,10,USD,https://www.glendaleexpresshotel.com/faq,2026-12-31
 2026-12,Glendale Express Hotel,https://journeyed.org/hotel/glendale-express-hotel-glendale-569f37/,Glendale,pets.fee,75,USD,https://www.glendaleexpresshotel.com/faq,2026-12-31
 2026-12,Glendale Express Hotel,https://journeyed.org/hotel/glendale-express-hotel-glendale-569f37/,Glendale,smoking.fee,250,USD,https://www.glendaleexpresshotel.com/faq,2026-12-31
-2026-12,Glendora Motel,https://journeyed.org/hotel/glendora-motel-glendora-81b63c/,Glendora,parking.fee,0,USD,https://www.glendoramotel.us/amenities.html,2026-12-18
+2026-12,Glendora Motel,https://journeyed.org/hotel/glendora-motel-glendora-81b63c/,Glendora,parking.fee,0,USD,https://www.glendoramotel.us/amenities.html,2026-12-31
 2026-12,Glenridge Inn Glendale Pasadena,https://journeyed.org/hotel/glenridge-inn-glendale-pasadena-glendale-8c8107/,Glendale,parking.fee,0,USD,https://www.glenridgeinn.com/accommodation-glendale/,2026-12-31
-2026-12,Grand Inn,https://journeyed.org/hotel/grand-inn-fullerton-39e3bd/,Fullerton,parking.fee,0,USD,http://grandinn.net/contact/,2026-12-18
+2026-12,Grand Inn,https://journeyed.org/hotel/grand-inn-fullerton-39e3bd/,Fullerton,parking.fee,0,USD,http://grandinn.net/contact/,2026-12-31
 2026-12,Grandview Inn,https://journeyed.org/hotel/grandview-inn-hermosa-beach-08ae67/,Hermosa Beach,parking.fee,0,USD,https://gvinn.com/,2026-12-31
 2026-12,Great Wolf Lodge | Southern California,https://journeyed.org/hotel/great-wolf-lodge-southern-california-garden-grove-5b1d92/,Garden Grove,deposit,100,USD,https://www.greatwolf.com/southern-california/faq,2026-12-31
 2026-12,H2O Hermosa,https://journeyed.org/hotel/h2o-hermosa-hermosa-beach-570dc4/,Hermosa Beach,resortFee,20,USD,https://www.h2ohermosa.com/faq,2026-12-29
@@ -167,8 +167,8 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Hotel Le Reve Pasadena,https://journeyed.org/hotel/hotel-le-reve-pasadena-pasadena-86f3f4/,Pasadena,pets.feePeriod,per-night,,https://hotellerevepasadena.com/hotel-policy,2026-12-31
 2026-12,Hotel Le Reve Pasadena,https://journeyed.org/hotel/hotel-le-reve-pasadena-pasadena-86f3f4/,Pasadena,smoking.fee,150,USD,https://hotellerevepasadena.com/hotel-policy,2026-12-31
 2026-12,Hotel Le Reve Pasadena,https://journeyed.org/hotel/hotel-le-reve-pasadena-pasadena-86f3f4/,Pasadena,deposit,150,USD,https://hotellerevepasadena.com/hotel-policy,2026-12-31
-2026-12,Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,parking.fee,0,USD,https://lexenboutique.com/,2026-12-19
-2026-12,Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,smoking.fee,300,USD,https://lexenboutique.com/hotel-policy/,2026-12-19
+2026-12,Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,parking.fee,0,USD,https://lexenboutique.com/,2026-12-31
+2026-12,Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,smoking.fee,300,USD,https://lexenboutique.com/hotel-policy/,2026-12-31
 2026-12,Hotel Lulu,https://journeyed.org/hotel/hotel-lulu-anaheim-ce8e86/,Anaheim,parking.fee,34,USD,https://hotellulu.com/amenities/,2026-12-31
 2026-12,Hotel Mai,https://journeyed.org/hotel/hotel-mai-long-beach-ff7ece/,Long Beach,parking.fee,20,USD,https://hotelmai.com/,2026-12-31
 2026-12,Hotel Mai,https://journeyed.org/hotel/hotel-mai-long-beach-ff7ece/,Long Beach,deposit,200,USD,https://hotelmai.com/faq/,2026-12-31
@@ -203,7 +203,7 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,ITH Hermosa Beach Surf Hostel LAX,https://journeyed.org/hotel/ith-hermosa-beach-surf-hostel-lax-hermosa-beach-0ed813/,Hermosa Beach,parking.fee,0,USD,https://ithhostels.com/ith-hermosa-beach-surf-hostel-lax/,2026-12-31
 2026-12,Jet Inn,https://journeyed.org/hotel/jet-inn-los-angeles-c9d0a8/,Los Angeles (other areas),parking.fee,0,USD,https://www.jetinn-la.us/amenities.html,2026-12-31
 2026-12,Kawada Hotel,https://journeyed.org/hotel/kawada-hotel-los-angeles-7be796/,Downtown Los Angeles,valet.fee,55,USD,https://www.kawadahotel.com/overview,2026-12-31
-2026-12,Kellogg West Conference Center And Hotel,https://journeyed.org/hotel/kellogg-west-conference-center-and-hotel-pomona-5f9988/,Pomona,parking.fee,0,USD,https://kelloggwest.com/rooms/,2026-12-18
+2026-12,Kellogg West Conference Center And Hotel,https://journeyed.org/hotel/kellogg-west-conference-center-and-hotel-pomona-5f9988/,Pomona,parking.fee,0,USD,https://kelloggwest.com/rooms/,2026-12-31
 2026-12,Kimpton Everly Hotel,https://journeyed.org/hotel/kimpton-everly-hotel-los-angeles-a953cf/,Hollywood,parking.fee,0,USD,https://www.everlyhotelhollywood.com/hollywood-restaurants/written-hand-at-ever-bar/,2026-12-05
 2026-12,Kings Inn Anaheim at The Park & Convention Center,https://journeyed.org/hotel/kings-inn-anaheim-at-the-park-and-convention-center-anaheim-647c0b/,Anaheim,resortFee,0,USD,https://kingsinnanaheim.com/,2026-12-05
 2026-12,kodō hotel,https://journeyed.org/hotel/kodo-hotel-los-angeles-a4c069/,Downtown Los Angeles,parking.fee,50,USD,https://kodohotel.com/hotel-policy/,2026-12-31
@@ -239,7 +239,7 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,deposit,200,USD,https://www.littleinnbythebay.com/rooms-suites/,2026-12-25
 2026-12,Los Angeles Inn and Suites,https://journeyed.org/hotel/los-angeles-inn-and-suites-los-angeles-8ac74c/,Los Angeles (other areas),parking.fee,0,USD,https://www.losangelesinnlax.com/cheap-motel-la-area/,2026-12-31
 2026-12,Magnolia Tree Hotel,https://journeyed.org/hotel/magnolia-tree-hotel-anaheim-7f5868/,Anaheim,parking.fee,10,USD,https://www.magnoliatreehotel.com/amenities-services/,2026-12-31
-2026-12,Malibu Country Inn,https://journeyed.org/hotel/malibu-country-inn-malibu-782672/,Malibu,pets.feePeriod,per-stay,,https://www.malibucountryinn.com/policies1,2026-12-19
+2026-12,Malibu Country Inn,https://journeyed.org/hotel/malibu-country-inn-malibu-782672/,Malibu,pets.feePeriod,per-stay,,https://www.malibucountryinn.com/policies1,2026-12-31
 2026-12,Marina Motel,https://journeyed.org/hotel/marina-motel-long-beach-c794ec/,Long Beach,parking.fee,0,USD,https://www.lbmarinamotel.com/,2026-12-31
 2026-12,Marina Seven Motel,https://journeyed.org/hotel/marina-seven-motel-los-angeles-d17851/,Venice,parking.fee,0,USD,https://www.marina7motella.us/amenities.html,2026-12-31
 2026-12,Miyako Hotel Los Angeles,https://journeyed.org/hotel/miyako-hotel-los-angeles-los-angeles-2f343b/,Downtown Los Angeles,valet.fee,50,USD,https://www.miyakola.com/hotel-policies.htm,2026-12-29
@@ -296,7 +296,7 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Pendry Newport Beach,https://journeyed.org/hotel/pendry-newport-beach-newport-beach-b5e3d7/,Newport Beach,valet.fee,70,USD,https://www.pendry.com/newport-beach/faqs/,2026-10-11
 2026-12,Pendry Newport Beach,https://journeyed.org/hotel/pendry-newport-beach-newport-beach-b5e3d7/,Newport Beach,pets.fee,150,USD,https://www.pendry.com/newport-beach/faqs/,2026-10-11
 2026-12,Plaza Inn Motel,https://journeyed.org/hotel/plaza-inn-motel-rosemead-7ddfc4/,Rosemead,parking.fee,0,USD,https://plazainnmotelrosemead.com/amenities.html,2026-12-31
-2026-12,Pomona Inn Motel,https://journeyed.org/hotel/pomona-inn-motel-pomona-99b533/,Pomona,parking.fee,0,USD,https://www.pomonainn.com/hotel-in-pomona-ca-faq.html,2026-12-19
+2026-12,Pomona Inn Motel,https://journeyed.org/hotel/pomona-inn-motel-pomona-99b533/,Pomona,parking.fee,0,USD,https://www.pomonainn.com/hotel-in-pomona-ca-faq.html,2026-12-31
 2026-12,Portofino Inn Burbank,https://journeyed.org/hotel/portofino-inn-burbank-burbank-1a7fd2/,Burbank,parking.fee,0,USD,http://www.portofinoburbank.com/faq.asp,2026-12-31
 2026-12,Providencia Motel,https://journeyed.org/hotel/providencia-motel-burbank-e89fc0/,Burbank,parking.fee,0,USD,https://www.providenciamotelburbank.com/amenities/,2026-12-31
 2026-12,Queens Inn Anaheim near The Park & Convention Center,https://journeyed.org/hotel/queens-inn-anaheim-near-the-park-and-convention-center-anaheim-dec383/,Anaheim,parking.fee,0,USD,https://queensinnanaheim.com/rooms/,2026-12-29
@@ -347,7 +347,7 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,Stallion Motel,https://journeyed.org/hotel/stallion-motel-los-angeles-2dacda/,Los Angeles (other areas),parking.fee,0,USD,https://www.stallionmotel-losangeles.us/amenities.html,2026-12-31
 2026-12,Stallion Motel,https://journeyed.org/hotel/stallion-motel-los-angeles-2dacda/,Los Angeles (other areas),deposit,40,USD,https://www.stallionmotel-losangeles.us/policies.html,2026-12-31
 2026-12,Stanford Inn & Suites,https://journeyed.org/hotel/stanford-inn-and-suites-anaheim-adc3f6/,Anaheim,smoking.fee,300,USD,https://www.stanfordinnanaheim.com/hotel-policies,2026-10-19
-2026-12,Starlight Inn Canoga Park,https://journeyed.org/hotel/starlight-inn-canoga-park-los-angeles-3b843f/,Los Angeles (other areas),parking.fee,0,USD,https://www.starlightinncanogaparkca.com/bob-hope-burbank-airport-faq.html,2026-12-18
+2026-12,Starlight Inn Canoga Park,https://journeyed.org/hotel/starlight-inn-canoga-park-los-angeles-3b843f/,Los Angeles (other areas),parking.fee,0,USD,https://www.starlightinncanogaparkca.com/bob-hope-burbank-airport-faq.html,2026-12-31
 2026-12,Starlight Inn South El Monte,https://journeyed.org/hotel/starlight-inn-south-el-monte-south-el-monte-785d0c/,South El Monte,parking.fee,0,USD,https://www.starlightinnsouthelmonte.com/South-El-Monte-California-Hotels-Amenities.html,2026-12-31
 2026-12,Studio City Court Yard Hotel,https://journeyed.org/hotel/studio-city-court-yard-hotel-los-angeles-f24639/,Studio City,parking.fee,0,USD,https://www.studiocitycourtyard.com/,2026-12-31
 2026-12,Studio City Inn,https://journeyed.org/hotel/studio-city-inn-los-angeles-cfc3bf/,Studio City,parking.fee,0,USD,https://www.studiocityinnlosangeles.us/amenities.html,2026-12-31
@@ -429,19 +429,19 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,The Pierside Santa Monica,https://journeyed.org/hotel/the-pierside-santa-monica-santa-monica-53714d/,Santa Monica,smoking.fee,400,USD,https://www.thepiersidehotel.com/faq/,2026-12-29
 2026-12,The Queen Mary,https://journeyed.org/hotel/the-queen-mary-long-beach-bf3763/,Long Beach,parking.fee,15,USD,https://www.queenmary.com/observation-bar/,2026-12-31
 2026-12,The Queen Mary,https://journeyed.org/hotel/the-queen-mary-long-beach-bf3763/,Long Beach,pets.fee,125,USD,https://www.queenmary.com/guest-policies.htm,2026-12-31
-2026-12,The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,parking.fee,35,USD,https://www.theranchlb.com/faqs,2026-12-19
-2026-12,The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,resortFee,55,USD,https://www.theranchlb.com/resort-policies,2026-12-19
+2026-12,The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,parking.fee,35,USD,https://www.theranchlb.com/faqs,2026-12-31
+2026-12,The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,resortFee,55,USD,https://www.theranchlb.com/resort-policies,2026-12-31
 2026-12,The Resort at Pelican Hill,https://journeyed.org/hotel/the-resort-at-pelican-hill-newport-coast-3020d9/,Newport Coast,resortFee,125,USD,https://pelicanhill.com/policies/,2026-12-31
 2026-12,The Resort at Pelican Hill,https://journeyed.org/hotel/the-resort-at-pelican-hill-newport-coast-3020d9/,Newport Coast,deposit,500,USD,https://pelicanhill.com/policies/,2026-12-31
-2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,parking.fee,75,USD,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-19
-2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,valet.fee,75,USD,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-19
-2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,pets.fee,350,USD,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-19
-2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,pets.feePeriod,per-stay,,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-19
+2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,parking.fee,75,USD,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-31
+2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,valet.fee,75,USD,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-31
+2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,pets.fee,350,USD,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-31
+2026-12,"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,pets.feePeriod,per-stay,,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-31
 2026-12,The Sojourn,https://journeyed.org/hotel/the-sojourn-sherman-oaks-e165a6/,Sherman Oaks,parking.fee,10,USD,https://www.thesojournshermanoaks.com/policies-faq,2026-10-19
 2026-12,The Sojourn,https://journeyed.org/hotel/the-sojourn-sherman-oaks-e165a6/,Sherman Oaks,deposit,100,USD,https://www.thesojournshermanoaks.com/policies-faq,2026-10-19
-2026-12,The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,parking.fee,25,USD,https://www.thesurfridermalibu.com/faq,2026-12-18
-2026-12,The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,resortFee,55,USD,https://www.thesurfridermalibu.com/faq,2026-12-18
-2026-12,The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,smoking.fee,500,USD,https://www.thesurfridermalibu.com/faq,2026-12-18
+2026-12,The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,parking.fee,25,USD,https://www.thesurfridermalibu.com/faq,2026-12-31
+2026-12,The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,resortFee,55,USD,https://www.thesurfridermalibu.com/faq,2026-12-31
+2026-12,The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,smoking.fee,500,USD,https://www.thesurfridermalibu.com/faq,2026-12-31
 2026-12,The Tangerine,https://journeyed.org/hotel/the-tangerine-burbank-1ef042/,Burbank,parking.fee,0,USD,https://www.thetangerine.com/best-hotel-in-burbank/,2026-12-31
 2026-12,The Venice Beach House,https://journeyed.org/hotel/the-venice-beach-house-los-angeles-84ae0a/,Venice,parking.fee,25,USD,https://www.venicebeachhouse.com/policies,2026-12-31
 2026-12,The Venice Beach House,https://journeyed.org/hotel/the-venice-beach-house-los-angeles-84ae0a/,Venice,smoking.fee,200,USD,https://www.venicebeachhouse.com/policies,2026-12-31
@@ -452,9 +452,9 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,"The Wayfarer Downtown LA, Tapestry Collection by Hilton",https://journeyed.org/hotel/the-wayfarer-downtown-la-tapestry-collection-by-hilton-los-angeles-295154/,Downtown Los Angeles,pets.fee,75,USD,https://www.wayfarerdtla.com/pet-policy/,2026-12-31
 2026-12,"The Wayfarer Downtown LA, Tapestry Collection by Hilton",https://journeyed.org/hotel/the-wayfarer-downtown-la-tapestry-collection-by-hilton-los-angeles-295154/,Downtown Los Angeles,pets.feePeriod,per-stay,,https://www.wayfarerdtla.com/pet-policy/,2026-12-31
 2026-12,"The Wayfarer Downtown LA, Tapestry Collection by Hilton",https://journeyed.org/hotel/the-wayfarer-downtown-la-tapestry-collection-by-hilton-los-angeles-295154/,Downtown Los Angeles,smoking.fee,250,USD,https://www.wayfarerdtla.com/faq/,2026-12-31
-2026-12,"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,parking.fee,30,USD,https://www.tillerhouse.com/faq.htm,2026-12-18
-2026-12,"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,pets.fee,75,USD,https://www.tillerhouse.com/faq.htm,2026-12-18
-2026-12,"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,pets.feePeriod,per-stay,,https://www.tillerhouse.com/faq.htm,2026-12-18
+2026-12,"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,parking.fee,30,USD,https://www.tillerhouse.com/faq.htm,2026-12-31
+2026-12,"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,pets.fee,75,USD,https://www.tillerhouse.com/faq.htm,2026-12-31
+2026-12,"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,pets.feePeriod,per-stay,,https://www.tillerhouse.com/faq.htm,2026-12-31
 2026-12,Topanga Canyon Inn Bed and Breakfast,https://journeyed.org/hotel/topanga-canyon-inn-bed-and-breakfast-topanga-480fc4/,Topanga,parking.fee,0,USD,https://www.topangacanyoninn.com/,2026-12-31
 2026-12,Topanga Canyon Inn Bed and Breakfast,https://journeyed.org/hotel/topanga-canyon-inn-bed-and-breakfast-topanga-480fc4/,Topanga,earlyCheckin.fee,20,USD,https://www.topangacanyoninn.com/policies,2026-12-31
 2026-12,Topanga Canyon Inn Bed and Breakfast,https://journeyed.org/hotel/topanga-canyon-inn-bed-and-breakfast-topanga-480fc4/,Topanga,lateCheckout.fee,20,USD,https://www.topangacanyoninn.com/policies,2026-12-31
@@ -476,7 +476,7 @@ edition,hotel,hotel_url,area,key,value,unit,source_url,checked_on
 2026-12,USC Hotel,https://journeyed.org/hotel/usc-hotel-los-angeles-536d2e/,Los Angeles (other areas),parking.fee,45,USD,https://uschotel.usc.edu/our-hotel,2026-10-19
 2026-12,Valley Hotel,https://journeyed.org/hotel/valley-hotel-rosemead-a8cf33/,Rosemead,parking.fee,0,USD,https://valleyhotel.net/,2026-12-31
 2026-12,Value Inn Bellflower,https://journeyed.org/hotel/value-inn-bellflower-bellflower-4cafaf/,Bellflower,parking.fee,0,USD,https://valueinnbellflowerca.com/amenities/,2026-12-31
-2026-12,Value Inn Motel,https://journeyed.org/hotel/value-inn-motel-los-angeles-74bee7/,Los Angeles (other areas),parking.fee,0,USD,https://www.valueinnsylmar.us/amenities.html,2026-12-18
+2026-12,Value Inn Motel,https://journeyed.org/hotel/value-inn-motel-los-angeles-74bee7/,Los Angeles (other areas),parking.fee,0,USD,https://www.valueinnsylmar.us/amenities.html,2026-12-31
 2026-12,Venice on the Beach Hotel,https://journeyed.org/hotel/venice-on-the-beach-hotel-los-angeles-394b9f/,Venice,deposit,100,USD,http://www.veniceonthebeachhotel.com/our-hotel/policies.html,2026-12-31
 2026-12,Venice Suites,https://journeyed.org/hotel/venice-suites-venice-eedb46/,Venice,pets.fee,150,USD,https://www.venicesuites.com/about-extended-stay-venice-beach,2026-10-19
 2026-12,Walnut Inn & Suites,https://journeyed.org/hotel/walnut-inn-and-suites-west-covina-31aea9/,West Covina,parking.fee,0,USD,https://www.walnutinnandsuites.us/amenities.html,2026-12-31

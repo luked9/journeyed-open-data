@@ -147,7 +147,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 10201,
+      "rows": 10202,
       "schema": {
         "fields": [
           {

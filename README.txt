@@ -13,7 +13,7 @@ Attribute as: Journeyed (https://journeyed.org/), CC BY 4.0, with a link to the 
 
 Contents
 --------
-- Los Angeles: 2602 hotels, 10201 sourced facts, 431 questions, 18181 ranking rows, 138 anchors
+- Los Angeles: 2602 hotels, 10202 sourced facts, 431 questions, 18181 ranking rows, 138 anchors
 
 Los Angeles:
   https://journeyed.org/data/open/los-angeles/hotels.csv     one row per hotel (place record, score, page URL)

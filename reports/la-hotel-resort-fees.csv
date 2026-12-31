@@ -4,7 +4,7 @@ hotel,hotel_url,area,key,value,unit,source_url,checked_on
 1 Hotel,https://journeyed.org/hotel/1-hotel-west-hollywood-39a29d/,West Hollywood,deposit,150,USD,https://www.1hotels.com/west-hollywood/faq,2026-12-31
 1 Hotel,https://journeyed.org/hotel/1-hotel-west-hollywood-39a29d/,West Hollywood,deposit.per,per-night,,https://www.1hotels.com/west-hollywood/faq,2026-12-31
 1 Hotel,https://journeyed.org/hotel/1-hotel-west-hollywood-39a29d/,West Hollywood,wifi.free,yes,,https://www.1hotels.com/west-hollywood/faq,2026-12-31
-20th Century Motor Lodge,https://journeyed.org/hotel/20th-century-motor-lodge-glendora-e37c42/,Glendora,wifi.free,yes,,https://20thcenturymotorlodge.com/rooms-and-rates,2026-12-19
+20th Century Motor Lodge,https://journeyed.org/hotel/20th-century-motor-lodge-glendora-e37c42/,Glendora,wifi.free,yes,,https://20thcenturymotorlodge.com/rooms-and-rates,2026-12-31
 AIR Venice,https://journeyed.org/hotel/air-venice-venice-ff70f0/,Venice,wifi.free,yes,,https://www.airinvenice.com/amenities-services/,2026-12-31
 AKA Beverly Hills,https://journeyed.org/hotel/aka-beverly-hills-beverly-hills-41d546/,Beverly Hills,wifi.free,yes,,https://www.stayaka.com/aka-central-park,2026-11-13
 Alamo Inn and Suites,https://journeyed.org/hotel/alamo-inn-and-suites-anaheim-8277ca/,Anaheim,wifi.free,yes,,https://www.thealamoinn.com/services,2026-10-11
@@ -19,7 +19,7 @@ Anaheim Portofino Inn & Suites,https://journeyed.org/hotel/anaheim-portofino-inn
 Atrium Hotel,https://journeyed.org/hotel/atrium-hotel-irvine-84c3c0/,Irvine,wifi.free,yes,,https://www.atriumhotel.com/guestrooms,2026-10-11
 Aventura Hotel,https://journeyed.org/hotel/aventura-hotel-los-angeles-9de073/,Koreatown,wifi.free,yes,,https://www.theaventurahotel.com/ADA-Text-Website.php,2026-12-31
 Azusa Inn Motel,https://journeyed.org/hotel/azusa-inn-motel-la-puente-0a39e4/,La Puente,wifi.free,yes,,https://www.azusainnlapuente.us/amenities.html,2026-11-13
-Balboa Inn,https://journeyed.org/hotel/balboa-inn-newport-beach-570232/,Newport Beach,wifi.free,yes,,https://www.balboainn.com/rooms/standard-rooms,2026-12-18
+Balboa Inn,https://journeyed.org/hotel/balboa-inn-newport-beach-570232/,Newport Beach,wifi.free,yes,,https://www.balboainn.com/rooms/standard-rooms,2026-12-31
 Bay Shores Peninsula Hotel,https://journeyed.org/hotel/bay-shores-peninsula-hotel-newport-beach-49c0a1/,Newport Beach,resortFee.includes,"water,bikes,beach-gear",,https://www.bayshoreshotel.com/faq/,2026-12-31
 Bay Shores Peninsula Hotel,https://journeyed.org/hotel/bay-shores-peninsula-hotel-newport-beach-49c0a1/,Newport Beach,wifi.free,yes,,https://www.bayshoreshotel.com/faq/,2026-12-31
 Baymont by Wyndham,https://journeyed.org/hotel/baymont-by-wyndham-monterey-park-566e76/,Monterey Park,wifi.free,yes,,https://www.wyndhamhotels.com/baymont/monterey-park-california/baymont-by-wyndham-monterey-park,2026-12-31
@@ -69,7 +69,7 @@ Cortona Inn and Suites,https://journeyed.org/hotel/cortona-inn-and-suites-anahei
 Cortona Inn and Suites,https://journeyed.org/hotel/cortona-inn-and-suites-anaheim-a88221/,Anaheim,deposit.per,per-night,,https://www.cortonainn.com/faqs,2026-10-03
 Cortona Inn and Suites,https://journeyed.org/hotel/cortona-inn-and-suites-anaheim-a88221/,Anaheim,wifi.free,yes,,https://www.cortonainn.com/faqs,2026-10-03
 Cozy Inn Costa Mesa,https://journeyed.org/hotel/cozy-inn-costa-mesa-costa-mesa-9b0cff/,Costa Mesa,wifi.free,yes,,https://cozyinn.com/hotel-room/handicap-accessible-double-queen-room/,2026-12-21
-Crescent Bay Inn,https://journeyed.org/hotel/crescent-bay-inn-laguna-beach-ca8843/,Laguna Beach,wifi.free,yes,,https://www.crescentbayinn.com/amenities-services/,2026-12-19
+Crescent Bay Inn,https://journeyed.org/hotel/crescent-bay-inn-laguna-beach-ca8843/,Laguna Beach,wifi.free,yes,,https://www.crescentbayinn.com/amenities-services/,2026-12-31
 Crystal Inn Suites & Spas LAX,https://journeyed.org/hotel/crystal-inn-suites-and-spas-lax-inglewood-6dffc6/,Inglewood,wifi.free,yes,,https://www.crystalinnlax.com/amenities/,2026-12-31
 Dana Point Marina Inn,https://journeyed.org/hotel/dana-point-marina-inn-dana-point-311bb3/,Dana Point,wifi.free,yes,,https://www.danapointmarinainn.com/rooms/pool-view-standard-king-room,2026-12-19
 Days Inn and Suites by Wyndham Anaheim,https://journeyed.org/hotel/days-inn-and-suites-by-wyndham-anaheim-anaheim-cba698/,Anaheim,wifi.free,yes,,https://www.wyndhamhotels.com/days-inn/anaheim-california/days-inn-and-suites-anaheim-at-disneyland-park,2026-12-31
@@ -109,23 +109,23 @@ Embassy Suites by Hilton Los Angeles International Airport North,https://journey
 Empire Inn LAX,https://journeyed.org/hotel/empire-inn-lax-los-angeles-a33244/,Inglewood,wifi.free,yes,,https://www.empireinnlax.com/guestrooms,2026-10-11
 Encore Inn,https://journeyed.org/hotel/encore-inn-inglewood-bfca1e/,Inglewood,wifi.free,yes,,https://www.encoreinnlax.com/guestrooms,2026-10-11
 Epic Hotel,https://journeyed.org/hotel/epic-hotel-pico-rivera-467b8b/,Pico Rivera,wifi.free,yes,,https://www.epichotelpicorivera.com/amenities-services/,2026-12-31
-Evergreen Inn,https://journeyed.org/hotel/evergreen-inn-covina-88d181/,Covina,wifi.free,yes,,https://www.evergreeninncovina.com/,2026-12-19
+Evergreen Inn,https://journeyed.org/hotel/evergreen-inn-covina-88d181/,Covina,wifi.free,yes,,https://www.evergreeninncovina.com/,2026-12-31
 Fenix Hotel Hollywood,https://journeyed.org/hotel/fenix-hotel-hollywood-los-angeles-60ea7f/,Hollywood,wifi.free,yes,,https://www.fenixhollywood.com/,2026-12-31
 Fountain Inn Motel Alhambra Los Angeles,https://journeyed.org/hotel/fountain-inn-motel-alhambra-los-angeles-alhambra-1734ea/,Alhambra,wifi.free,yes,,https://fountaininnla.com/amenities.html,2026-12-31
 Frazier View Motel,https://journeyed.org/hotel/frazier-view-motel-frazier-park-8a3fb1/,Frazier Park,wifi.free,yes,,https://www.frazierviewmotel.com/about-us.html,2026-12-19
 Galaxy Inn,https://journeyed.org/hotel/galaxy-inn-culver-city-9d76e6/,Culver City,wifi.free,yes,,https://www.galaxyinnla.us/amenities.html,2026-12-31
-Garden Inn and Suites,https://journeyed.org/hotel/garden-inn-and-suites-glendora-771f13/,Glendora,wifi.free,yes,,https://www.gardeninnglendora.com/faq.asp,2026-12-18
+Garden Inn and Suites,https://journeyed.org/hotel/garden-inn-and-suites-glendora-771f13/,Glendora,wifi.free,yes,,https://www.gardeninnglendora.com/faq.asp,2026-12-31
 Garden Inn San Gabriel,https://journeyed.org/hotel/garden-inn-san-gabriel-san-gabriel-3f14d6/,San Gabriel,wifi.free,yes,,https://gardeninnsangabriel.com/amenities.html,2026-12-31
 Garden Suite Hotel,https://journeyed.org/hotel/garden-suite-hotel-los-angeles-dafedd/,Koreatown,wifi.free,yes,,https://gardensuitehotel.com/room-%26-suites,2026-12-31
-Garey Motel Pomona,https://journeyed.org/hotel/garey-motel-pomona-pomona-300d55/,Pomona,wifi.free,yes,,https://www.gareymotelpomona.com/amenities-services/,2026-12-19
+Garey Motel Pomona,https://journeyed.org/hotel/garey-motel-pomona-pomona-300d55/,Pomona,wifi.free,yes,,https://www.gareymotelpomona.com/amenities-services/,2026-12-31
 Gateway Hotel Santa Monica,https://journeyed.org/hotel/gateway-hotel-santa-monica-santa-monica-d0a412/,Santa Monica,wifi.free,yes,,https://www.gatewayhotel.com/accommodations/1-king-bed,2026-12-31
 Geneva Motel,https://journeyed.org/hotel/geneva-motel-inglewood-455aa6/,Inglewood,wifi.free,yes,,https://www.genevainnlax.com/amenities/,2026-12-31
 Glendale Express Hotel,https://journeyed.org/hotel/glendale-express-hotel-glendale-569f37/,Glendale,smoking.fee,250,USD,https://www.glendaleexpresshotel.com/faq,2026-12-31
 Glendale Express Hotel,https://journeyed.org/hotel/glendale-express-hotel-glendale-569f37/,Glendale,wifi.free,yes,,https://www.glendaleexpresshotel.com/faq,2026-12-31
-Glendora Motel,https://journeyed.org/hotel/glendora-motel-glendora-81b63c/,Glendora,wifi.free,yes,,https://www.glendoramotel.us/amenities.html,2026-12-18
+Glendora Motel,https://journeyed.org/hotel/glendora-motel-glendora-81b63c/,Glendora,wifi.free,yes,,https://www.glendoramotel.us/amenities.html,2026-12-31
 Glenridge Inn Glendale Pasadena,https://journeyed.org/hotel/glenridge-inn-glendale-pasadena-glendale-8c8107/,Glendale,wifi.free,yes,,https://www.glenridgeinn.com/amenities-and-services/,2026-12-31
-Grand Inn,https://journeyed.org/hotel/grand-inn-fullerton-39e3bd/,Fullerton,wifi.free,yes,,http://grandinn.net/,2026-12-18
-Graziadio Executive Center,https://journeyed.org/hotel/graziadio-executive-center-malibu-87310c/,Malibu,wifi.free,yes,,https://villagraziadio.com/accommodations-2/,2026-12-18
+Grand Inn,https://journeyed.org/hotel/grand-inn-fullerton-39e3bd/,Fullerton,wifi.free,yes,,http://grandinn.net/,2026-12-31
+Graziadio Executive Center,https://journeyed.org/hotel/graziadio-executive-center-malibu-87310c/,Malibu,wifi.free,yes,,https://villagraziadio.com/accommodations-2/,2026-12-31
 Great Wolf Lodge | Southern California,https://journeyed.org/hotel/great-wolf-lodge-southern-california-garden-grove-5b1d92/,Garden Grove,deposit,100,USD,https://www.greatwolf.com/southern-california/faq,2026-12-31
 Great Wolf Lodge | Southern California,https://journeyed.org/hotel/great-wolf-lodge-southern-california-garden-grove-5b1d92/,Garden Grove,deposit.per,per-night,,https://www.greatwolf.com/southern-california/faq,2026-12-31
 "H Hotel Los Angeles, Curio Collection by Hilton",https://journeyed.org/hotel/h-hotel-los-angeles-curio-collection-by-hilton-los-angeles-c275f6/,Westchester,wifi.free,yes,,https://hhotellosangeles.com/waypoint-kitchen-bar/,2026-12-31
@@ -184,8 +184,8 @@ Hotel June West LA,https://journeyed.org/hotel/hotel-june-west-la-los-angeles-ef
 Hotel Le Reve Pasadena,https://journeyed.org/hotel/hotel-le-reve-pasadena-pasadena-86f3f4/,Pasadena,smoking.fee,150,USD,https://hotellerevepasadena.com/hotel-policy,2026-12-31
 Hotel Le Reve Pasadena,https://journeyed.org/hotel/hotel-le-reve-pasadena-pasadena-86f3f4/,Pasadena,deposit,150,USD,https://hotellerevepasadena.com/hotel-policy,2026-12-31
 Hotel Le Reve Pasadena,https://journeyed.org/hotel/hotel-le-reve-pasadena-pasadena-86f3f4/,Pasadena,wifi.free,no,,https://hotellerevepasadena.com/hotel-policy,2026-12-31
-Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,smoking.fee,300,USD,https://lexenboutique.com/hotel-policy/,2026-12-19
-Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,wifi.free,yes,,https://lexenboutique.com/,2026-12-19
+Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,smoking.fee,300,USD,https://lexenboutique.com/hotel-policy/,2026-12-31
+Hotel Lexen,https://journeyed.org/hotel/hotel-lexen-santa-clarita-3c1271/,Santa Clarita,wifi.free,yes,,https://lexenboutique.com/,2026-12-31
 Hotel Lulu,https://journeyed.org/hotel/hotel-lulu-anaheim-ce8e86/,Anaheim,wifi.free,yes,,https://hotellulu.com/amenities/,2026-12-31
 Hotel Mai,https://journeyed.org/hotel/hotel-mai-long-beach-ff7ece/,Long Beach,deposit,200,USD,https://hotelmai.com/faq/,2026-12-31
 Hotel Mai,https://journeyed.org/hotel/hotel-mai-long-beach-ff7ece/,Long Beach,wifi.free,yes,,https://hotelmai.com/accommodation/accessible-king-room-with-balcony/,2026-12-31
@@ -215,10 +215,10 @@ Huntington Beach Inn,https://journeyed.org/hotel/huntington-beach-inn-huntington
 Hyde Park Motel,https://journeyed.org/hotel/hyde-park-motel-los-angeles-99805a/,Los Angeles (other areas),wifi.free,yes,,https://www.hydeparkmotel-la.us/amenities.html,2026-11-13
 Inn at Venice Beach,https://journeyed.org/hotel/inn-at-venice-beach-los-angeles-734c9a/,Marina del Rey,wifi.free,yes,,https://www.innatvenicebeach.com/venice-beach-accommodations/,2026-12-31
 Inn of Long Beach,https://journeyed.org/hotel/inn-of-long-beach-long-beach-acd0db/,Long Beach,wifi.free,yes,,http://www.innoflongbeach.com/faq.asp,2026-12-31
-Islander Motel,https://journeyed.org/hotel/islander-motel-los-angeles-323847/,Los Angeles (other areas),wifi.free,yes,,https://www.theislandermotel.org/apartments,2026-12-18
+Islander Motel,https://journeyed.org/hotel/islander-motel-los-angeles-323847/,Los Angeles (other areas),wifi.free,yes,,https://www.theislandermotel.org/apartments,2026-12-31
 Jet Inn,https://journeyed.org/hotel/jet-inn-los-angeles-c9d0a8/,Los Angeles (other areas),wifi.free,yes,,https://www.jetinn-la.us/amenities.html,2026-12-31
 Kawada Hotel,https://journeyed.org/hotel/kawada-hotel-los-angeles-7be796/,Downtown Los Angeles,wifi.free,yes,,https://www.kawadahotel.com/guestrooms,2026-12-31
-Kellogg West Conference Center And Hotel,https://journeyed.org/hotel/kellogg-west-conference-center-and-hotel-pomona-5f9988/,Pomona,wifi.free,yes,,https://kelloggwest.com/rooms/,2026-12-18
+Kellogg West Conference Center And Hotel,https://journeyed.org/hotel/kellogg-west-conference-center-and-hotel-pomona-5f9988/,Pomona,wifi.free,yes,,https://kelloggwest.com/rooms/,2026-12-31
 Kimpton Everly Hotel,https://journeyed.org/hotel/kimpton-everly-hotel-los-angeles-a953cf/,Hollywood,wifi.free,yes,,https://www.everlyhotelhollywood.com/faq/,2026-12-05
 Kimpton Hotel Palomar Los Angeles Beverly Hills,https://journeyed.org/hotel/kimpton-hotel-palomar-los-angeles-beverly-hills-los-angeles-6e88a1/,Westwood,wifi.free,yes,,https://www.hotelpalomar-beverlyhills.com/faq/,2026-12-12
 Kimpton La Peer West Hollywood,https://journeyed.org/hotel/kimpton-la-peer-west-hollywood-west-hollywood-285817/,West Hollywood,wifi.free,yes,,https://www.lapeerhotel.com/faq/,2026-12-05
@@ -256,8 +256,8 @@ Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-
 Little Inn By the Bay,https://journeyed.org/hotel/little-inn-by-the-bay-newport-beach-199a95/,Newport Beach,wifi.free,yes,,https://www.littleinnbythebay.com/amenities-services/,2026-12-25
 Los Angeles Inn and Suites,https://journeyed.org/hotel/los-angeles-inn-and-suites-los-angeles-8ac74c/,Los Angeles (other areas),wifi.free,yes,,https://www.losangelesinnlax.com/cheap-rooms-near-lax/,2026-12-31
 Magnolia Tree Hotel,https://journeyed.org/hotel/magnolia-tree-hotel-anaheim-7f5868/,Anaheim,wifi.free,yes,,https://www.magnoliatreehotel.com/amenities-services/,2026-12-31
-Malibu Country Inn,https://journeyed.org/hotel/malibu-country-inn-malibu-782672/,Malibu,wifi.free,yes,,https://www.malibucountryinn.com/amenities,2026-12-19
-Malibu Inn,https://journeyed.org/hotel/malibu-inn-malibu-ab5378/,Malibu,wifi.free,yes,,https://themalibuinn.com/rooms/,2026-12-19
+Malibu Country Inn,https://journeyed.org/hotel/malibu-country-inn-malibu-782672/,Malibu,wifi.free,yes,,https://www.malibucountryinn.com/amenities,2026-12-31
+Malibu Inn,https://journeyed.org/hotel/malibu-inn-malibu-ab5378/,Malibu,wifi.free,yes,,https://themalibuinn.com/rooms/,2026-12-31
 Marina Motel,https://journeyed.org/hotel/marina-motel-long-beach-c794ec/,Long Beach,wifi.free,yes,,https://www.lbmarinamotel.com/,2026-12-31
 Marina Seven Motel,https://journeyed.org/hotel/marina-seven-motel-los-angeles-d17851/,Venice,wifi.free,yes,,https://www.marina7motella.us/amenities.html,2026-12-31
 Metro Plaza Hotel,https://journeyed.org/hotel/metro-plaza-hotel-los-angeles-190134/,Downtown Los Angeles,wifi.free,yes,,https://www.metroplazahotellosangeles.site/amenities.html,2026-12-31
@@ -294,7 +294,7 @@ Pacific Palms Resort,https://journeyed.org/hotel/pacific-palms-resort-city-of-in
 Palihotel Melrose,https://journeyed.org/hotel/palihotel-melrose-los-angeles-1aa232/,West Hollywood,wifi.free,yes,,https://www.palisociety.com/hotels/melrose,2026-12-31
 Palihotel Westwood Village,https://journeyed.org/hotel/palihotel-westwood-village-los-angeles-947c64/,Westwood,wifi.free,yes,,https://www.palisociety.com/hotels/westwood-village/faq,2026-12-31
 Palihouse West Hollywood,https://journeyed.org/hotel/palihouse-west-hollywood-los-angeles-758142/,West Hollywood,wifi.free,yes,,https://www.palisociety.com/hotels/west-hollywood/faq,2026-12-31
-Palm Garden Hotel,https://journeyed.org/hotel/palm-garden-hotel-thousand-oaks-6f4026/,Thousand Oaks,wifi.free,yes,,https://www.palmgardenhotel.com/,2026-12-19
+Palm Garden Hotel,https://journeyed.org/hotel/palm-garden-hotel-thousand-oaks-6f4026/,Thousand Oaks,wifi.free,yes,,https://www.palmgardenhotel.com/,2026-12-31
 Palm Motel - Rosemead,https://journeyed.org/hotel/palm-motel-rosemead-rosemead-26f22a/,Rosemead,wifi.free,yes,,https://palminnmotelrosemead.com/amenities,2026-12-31
 Palm Tree Inn,https://journeyed.org/hotel/palm-tree-inn-los-angeles-afdb78/,Los Angeles (other areas),wifi.free,yes,,https://www.palmtreeinnnhills.us/amenities.html,2026-12-31
 Parkside Inn Anaheim,https://journeyed.org/hotel/parkside-inn-anaheim-anaheim-7f0dd1/,Anaheim,deposit,100,USD,https://www.parksideinnanaheim.com/amenities,2026-12-31
@@ -311,7 +311,7 @@ Pendry Newport Beach,https://journeyed.org/hotel/pendry-newport-beach-newport-be
 Pendry Newport Beach,https://journeyed.org/hotel/pendry-newport-beach-newport-beach-b5e3d7/,Newport Beach,wifi.free,yes,,https://www.pendry.com/newport-beach/accommodations/,2026-10-11
 Plaza Inn Motel,https://journeyed.org/hotel/plaza-inn-motel-rosemead-7ddfc4/,Rosemead,wifi.free,yes,,https://plazainnmotelrosemead.com/amenities.html,2026-12-31
 Plaza La Reina,https://journeyed.org/hotel/plaza-la-reina-los-angeles-a67d13/,Westwood,wifi.free,yes,,https://www.plazalareina.com/,2026-12-31
-Pomona Inn Motel,https://journeyed.org/hotel/pomona-inn-motel-pomona-99b533/,Pomona,wifi.free,yes,,https://www.pomonainn.com/pomona-ca-hotel-amenities.html,2026-12-19
+Pomona Inn Motel,https://journeyed.org/hotel/pomona-inn-motel-pomona-99b533/,Pomona,wifi.free,yes,,https://www.pomonainn.com/pomona-ca-hotel-amenities.html,2026-12-31
 Portofino Inn Burbank,https://journeyed.org/hotel/portofino-inn-burbank-burbank-1a7fd2/,Burbank,wifi.free,yes,,http://www.portofinoburbank.com/faq.asp,2026-12-31
 Providencia Motel,https://journeyed.org/hotel/providencia-motel-burbank-e89fc0/,Burbank,wifi.free,yes,,https://www.providenciamotelburbank.com/amenities/,2026-12-31
 Queens Inn Anaheim near The Park & Convention Center,https://journeyed.org/hotel/queens-inn-anaheim-near-the-park-and-convention-center-anaheim-dec383/,Anaheim,wifi.free,yes,,https://queensinnanaheim.com/hotel-near-conventions/,2026-12-29
@@ -369,7 +369,7 @@ Seaside Motel,https://journeyed.org/hotel/seaside-motel-redondo-beach-f311b8/,Re
 Shutters on the Beach,https://journeyed.org/hotel/shutters-on-the-beach-santa-monica-371b3c/,Santa Monica,resortFee.includes,yoga,,https://www.shuttersonthebeach.com/spa/one-spa/,2026-12-31
 Shutters on the Beach,https://journeyed.org/hotel/shutters-on-the-beach-santa-monica-371b3c/,Santa Monica,wifi.free,yes,,https://www.shuttersonthebeach.com/about/,2026-12-31
 Sierra Inn,https://journeyed.org/hotel/sierra-inn-south-el-monte-c125ad/,South El Monte,wifi.free,yes,,https://www.sierrainnsouthelmonte.us/amenities.html,2026-12-31
-Sierra Pelona Motel,https://journeyed.org/hotel/sierra-pelona-motel-santa-clarita-be3cc5/,Santa Clarita,wifi.free,yes,,https://sierrapelonamotel.com/,2026-12-19
+Sierra Pelona Motel,https://journeyed.org/hotel/sierra-pelona-motel-santa-clarita-be3cc5/,Santa Clarita,wifi.free,yes,,https://sierrapelonamotel.com/,2026-12-31
 Signal Hill Motel,https://journeyed.org/hotel/signal-hill-motel-signal-hill-fb7af9/,Signal Hill,lateCheckout.fee,25,USD,https://signalhillmotel.com/,2026-12-31
 Signal Hill Motel,https://journeyed.org/hotel/signal-hill-motel-signal-hill-fb7af9/,Signal Hill,wifi.free,yes,,https://signalhillmotel.com/faq,2026-12-31
 Sleepy Dancers,https://journeyed.org/hotel/sleepy-dancers-north-hollywood-535ec9/,North Hollywood,smoking.fee,30,USD,https://www.sleepydancers.com/,2026-12-31
@@ -380,7 +380,7 @@ Stallion Motel,https://journeyed.org/hotel/stallion-motel-los-angeles-2dacda/,Lo
 Stallion Motel,https://journeyed.org/hotel/stallion-motel-los-angeles-2dacda/,Los Angeles (other areas),wifi.free,yes,,https://www.stallionmotel-losangeles.us/amenities.html,2026-12-31
 Stanford Inn & Suites,https://journeyed.org/hotel/stanford-inn-and-suites-anaheim-adc3f6/,Anaheim,smoking.fee,300,USD,https://www.stanfordinnanaheim.com/hotel-policies,2026-10-19
 Stanford Inn & Suites,https://journeyed.org/hotel/stanford-inn-and-suites-anaheim-adc3f6/,Anaheim,wifi.free,yes,,https://www.stanfordinnanaheim.com/anaheim-hotel-rooms,2026-10-19
-Starlight Inn Canoga Park,https://journeyed.org/hotel/starlight-inn-canoga-park-los-angeles-3b843f/,Los Angeles (other areas),wifi.free,yes,,https://www.starlightinncanogaparkca.com/bob-hope-burbank-airport-faq.html,2026-12-18
+Starlight Inn Canoga Park,https://journeyed.org/hotel/starlight-inn-canoga-park-los-angeles-3b843f/,Los Angeles (other areas),wifi.free,yes,,https://www.starlightinncanogaparkca.com/bob-hope-burbank-airport-faq.html,2026-12-31
 Starlight Inn,https://journeyed.org/hotel/starlight-inn-los-angeles-ac33dc/,Los Angeles (other areas),wifi.free,yes,,https://www.starlightinnla.com/amenities.html,2026-12-31
 Starlight Inn South El Monte,https://journeyed.org/hotel/starlight-inn-south-el-monte-south-el-monte-785d0c/,South El Monte,wifi.free,yes,,https://www.starlightinnsouthelmonte.com/Motel-in-South-El-Monte-California-FAQ.html,2026-12-31
 Stay On Beverly,https://journeyed.org/hotel/stay-on-beverly-los-angeles-208025/,Koreatown,wifi.free,yes,,http://www.stayonbeverly.com/,2026-12-31
@@ -459,7 +459,7 @@ The LINE LA,https://journeyed.org/hotel/the-line-la-los-angeles-1c473b/,Koreatow
 The LINE LA,https://journeyed.org/hotel/the-line-la-los-angeles-1c473b/,Koreatown,wifi.free,yes,,https://www.thelinehotel.com/los-angeles/amenities/,2026-12-29
 The Live Hotel,https://journeyed.org/hotel/the-live-hotel-los-angeles-0c456a/,Downtown Los Angeles,deposit,100,USD,https://www.thelivehotel.com/faq/,2026-12-31
 The Live Hotel,https://journeyed.org/hotel/the-live-hotel-los-angeles-0c456a/,Downtown Los Angeles,wifi.free,yes,,https://www.thelivehotel.com/amenities/,2026-12-31
-The M Malibu,https://journeyed.org/hotel/the-m-malibu-malibu-59a14f/,Malibu,wifi.free,yes,,https://www.themmalibu.com/rooms,2026-12-18
+The M Malibu,https://journeyed.org/hotel/the-m-malibu-malibu-59a14f/,Malibu,wifi.free,yes,,https://www.themmalibu.com/rooms,2026-12-31
 The Moment Hotel,https://journeyed.org/hotel/the-moment-hotel-los-angeles-82b7bf/,West Hollywood,smoking.fee,250,USD,https://www.themomenthotel.com/faqs/,2026-12-31
 The Moment Hotel,https://journeyed.org/hotel/the-moment-hotel-los-angeles-82b7bf/,West Hollywood,deposit,100,USD,https://www.themomenthotel.com/faqs/,2026-12-31
 The Moment Hotel,https://journeyed.org/hotel/the-moment-hotel-los-angeles-82b7bf/,West Hollywood,wifi.free,yes,,https://www.themomenthotel.com/amenities/,2026-12-31
@@ -467,19 +467,19 @@ The Old Turner Inn,https://journeyed.org/hotel/the-old-turner-inn-avalon-2939ae/
 The Pierside Santa Monica,https://journeyed.org/hotel/the-pierside-santa-monica-santa-monica-53714d/,Santa Monica,resortFee.includes,"wifi,fitness,coffee,water,bikes,beach-gear,yoga",,https://www.thepiersidehotel.com/faq/,2026-12-29
 The Pierside Santa Monica,https://journeyed.org/hotel/the-pierside-santa-monica-santa-monica-53714d/,Santa Monica,smoking.fee,400,USD,https://www.thepiersidehotel.com/faq/,2026-12-29
 The Pierside Santa Monica,https://journeyed.org/hotel/the-pierside-santa-monica-santa-monica-53714d/,Santa Monica,wifi.free,yes,,https://www.thepiersidehotel.com/rooms/dog-friendly/,2026-12-29
-The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,resortFee,55,USD,https://www.theranchlb.com/resort-policies,2026-12-19
-The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,resortFee.includes,"wifi,fitness,coffee,water,yoga",,https://www.theranchlb.com/resort-policies,2026-12-19
-The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,wifi.free,yes,,https://www.theranchlb.com/faqs,2026-12-19
+The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,resortFee,55,USD,https://www.theranchlb.com/resort-policies,2026-12-31
+The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,resortFee.includes,"wifi,fitness,coffee,water,yoga",,https://www.theranchlb.com/resort-policies,2026-12-31
+The Ranch at Laguna Beach,https://journeyed.org/hotel/the-ranch-at-laguna-beach-laguna-beach-e35c24/,Laguna Beach,wifi.free,yes,,https://www.theranchlb.com/faqs,2026-12-31
 The Resort at Pelican Hill,https://journeyed.org/hotel/the-resort-at-pelican-hill-newport-coast-3020d9/,Newport Coast,resortFee,125,USD,https://pelicanhill.com/policies/,2026-12-31
 The Resort at Pelican Hill,https://journeyed.org/hotel/the-resort-at-pelican-hill-newport-coast-3020d9/,Newport Coast,deposit,500,USD,https://pelicanhill.com/policies/,2026-12-31
 The Resort at Pelican Hill,https://journeyed.org/hotel/the-resort-at-pelican-hill-newport-coast-3020d9/,Newport Coast,deposit.per,per-night,,https://pelicanhill.com/policies/,2026-12-31
 The Richland,https://journeyed.org/hotel/the-richland-orange-99dbc4/,Orange,wifi.free,yes,,https://therichland.com/hotel/,2026-12-31
-"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,wifi.free,yes,,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-19
+"The Ritz-Carlton, Laguna Niguel",https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/,Dana Point,wifi.free,yes,,https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d,2026-12-31
 The Sojourn,https://journeyed.org/hotel/the-sojourn-sherman-oaks-e165a6/,Sherman Oaks,deposit,100,USD,https://www.thesojournshermanoaks.com/policies-faq,2026-10-19
 The Sojourn,https://journeyed.org/hotel/the-sojourn-sherman-oaks-e165a6/,Sherman Oaks,wifi.free,yes,,https://www.thesojournshermanoaks.com/hotel-rooms-sherman-oaks-ca,2026-10-19
-The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,resortFee,55,USD,https://www.thesurfridermalibu.com/faq,2026-12-18
-The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,smoking.fee,500,USD,https://www.thesurfridermalibu.com/faq,2026-12-18
-The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,wifi.free,yes,,https://www.thesurfridermalibu.com/faq,2026-12-18
+The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,resortFee,55,USD,https://www.thesurfridermalibu.com/faq,2026-12-31
+The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,smoking.fee,500,USD,https://www.thesurfridermalibu.com/faq,2026-12-31
+The Surfrider Malibu,https://journeyed.org/hotel/the-surfrider-malibu-malibu-a16091/,Malibu,wifi.free,yes,,https://www.thesurfridermalibu.com/faq,2026-12-31
 The Tangerine,https://journeyed.org/hotel/the-tangerine-burbank-1ef042/,Burbank,wifi.free,yes,,https://www.thetangerine.com/best-hotel-in-burbank/,2026-12-31
 The Venice Beach House,https://journeyed.org/hotel/the-venice-beach-house-los-angeles-84ae0a/,Venice,smoking.fee,200,USD,https://www.venicebeachhouse.com/policies,2026-12-31
 The Venice Beach House,https://journeyed.org/hotel/the-venice-beach-house-los-angeles-84ae0a/,Venice,wifi.free,yes,,https://www.venicebeachhouse.com/rooms,2026-12-31
@@ -487,7 +487,7 @@ The Venice Beach House,https://journeyed.org/hotel/the-venice-beach-house-los-an
 "The Wayfarer Downtown LA, Tapestry Collection by Hilton",https://journeyed.org/hotel/the-wayfarer-downtown-la-tapestry-collection-by-hilton-los-angeles-295154/,Downtown Los Angeles,resortFee,25,USD,https://www.wayfarerdtla.com/faq/,2026-12-31
 "The Wayfarer Downtown LA, Tapestry Collection by Hilton",https://journeyed.org/hotel/the-wayfarer-downtown-la-tapestry-collection-by-hilton-los-angeles-295154/,Downtown Los Angeles,smoking.fee,250,USD,https://www.wayfarerdtla.com/faq/,2026-12-31
 "The Wayfarer Downtown LA, Tapestry Collection by Hilton",https://journeyed.org/hotel/the-wayfarer-downtown-la-tapestry-collection-by-hilton-los-angeles-295154/,Downtown Los Angeles,wifi.free,no,,https://www.wayfarerdtla.com/faq/,2026-12-31
-"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,wifi.free,yes,,https://www.tillerhouse.com/faq.htm,2026-12-18
+"Tiller House, Laguna Hills, A Tribute Portfolio Hotel",https://journeyed.org/hotel/tiller-house-laguna-hills-a-tribute-portfolio-hotel-laguna-hills-f99e24/,Laguna Hills,wifi.free,yes,,https://www.tillerhouse.com/faq.htm,2026-12-31
 Topanga Canyon Inn Bed and Breakfast,https://journeyed.org/hotel/topanga-canyon-inn-bed-and-breakfast-topanga-480fc4/,Topanga,earlyCheckin.fee,20,USD,https://www.topangacanyoninn.com/policies,2026-12-31
 Topanga Canyon Inn Bed and Breakfast,https://journeyed.org/hotel/topanga-canyon-inn-bed-and-breakfast-topanga-480fc4/,Topanga,lateCheckout.fee,20,USD,https://www.topangacanyoninn.com/policies,2026-12-31
 Topanga Canyon Inn Bed and Breakfast,https://journeyed.org/hotel/topanga-canyon-inn-bed-and-breakfast-topanga-480fc4/,Topanga,wifi.free,yes,,https://www.topangacanyoninn.com/,2026-12-31
@@ -517,7 +517,7 @@ Unik Motel,https://journeyed.org/hotel/unik-motel-harbor-city-370f67/,Harbor Cit
 USC Hotel,https://journeyed.org/hotel/usc-hotel-los-angeles-536d2e/,Los Angeles (other areas),wifi.free,yes,,https://uschotel.usc.edu/rooms,2026-10-19
 Valley Hotel,https://journeyed.org/hotel/valley-hotel-rosemead-a8cf33/,Rosemead,wifi.free,yes,,https://valleyhotel.net/rooms/,2026-12-31
 Value Inn Bellflower,https://journeyed.org/hotel/value-inn-bellflower-bellflower-4cafaf/,Bellflower,wifi.free,yes,,https://valueinnbellflowerca.com/amenities/,2026-12-31
-Value Inn Motel,https://journeyed.org/hotel/value-inn-motel-los-angeles-74bee7/,Los Angeles (other areas),wifi.free,yes,,https://www.valueinnsylmar.us/amenities.html,2026-12-18
+Value Inn Motel,https://journeyed.org/hotel/value-inn-motel-los-angeles-74bee7/,Los Angeles (other areas),wifi.free,yes,,https://www.valueinnsylmar.us/amenities.html,2026-12-31
 Venice on the Beach Hotel,https://journeyed.org/hotel/venice-on-the-beach-hotel-los-angeles-394b9f/,Venice,deposit,100,USD,http://www.veniceonthebeachhotel.com/our-hotel/policies.html,2026-12-31
 Venice on the Beach Hotel,https://journeyed.org/hotel/venice-on-the-beach-hotel-los-angeles-394b9f/,Venice,wifi.free,yes,,http://www.veniceonthebeachhotel.com/our-hotel/amenities.html,2026-12-31
 Venice Suites,https://journeyed.org/hotel/venice-suites-venice-eedb46/,Venice,wifi.free,yes,,https://www.venicesuites.com/extended-stay-suites-venice-beach,2026-10-19
