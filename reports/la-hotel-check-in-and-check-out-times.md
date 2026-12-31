@@ -2,28 +2,28 @@
 
 Check-in and Check-out Times at LA Hotels. Published 2026-10-03. Data checked December 2026.
 
-Of 231 hotels in the Los Angeles area that state a check-in time on their own website, 55% say 3 PM, and 28% make guests wait until 4 PM or later.
+Of 233 hotels in the Los Angeles area that state a check-in time on their own website, 55% say 3 PM, and 28% make guests wait until 4 PM or later.
 
-Sample: 231 hotels that state a check-in time, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 233 hotels that state a check-in time, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **3 PM** most common check-in time (126 of 231 hotels stating one (55%))
-- **11 AM** most common check-out time (196 of 241 hotels stating one (81%))
-- **28%** check in at 4 PM or later (65 of 231 hotels stating a check-in time)
-- **14%** let guests stay until noon or later (34 of 241 hotels stating a check-out time)
+- **3 PM** most common check-in time (128 of 233 hotels stating one (55%))
+- **11 AM** most common check-out time (195 of 242 hotels stating one (81%))
+- **28%** check in at 4 PM or later (65 of 233 hotels stating a check-in time)
+- **15%** let guests stay until noon or later (36 of 242 hotels stating a check-out time)
 
 ## Key findings
 
-- Of the 231 hotels that state a check-in time, 126 (55%) say 3 PM.
+- Of the 233 hotels that state a check-in time, 128 (55%) say 3 PM.
 - 65 (28%) start check-in at 4 PM or later.
-- Of the 241 hotels that state a check-out time, 196 (81%) say 11 AM.
-- 34 (14%) give guests until noon or later.
-- 42 hotels state a minimum age to check in: 24 say 18 and 18 say 21 or older.
+- Of the 242 hotels that state a check-out time, 195 (81%) say 11 AM.
+- 36 (15%) give guests until noon or later.
+- 47 hotels state a minimum age to check in: 28 say 18 and 19 say 21 or older.
 
 ## What time is check-in at LA hotels?
 
-Of the 463 hotel websites we have read at least one detail from, 231 (50%) state a check-in time.
+Of the 464 hotel websites we have read at least one detail from, 233 (50%) state a check-in time.
 
 **Stated check-in times**
 
@@ -33,14 +33,14 @@ Of the 463 hotel websites we have read at least one detail from, 231 (50%) state
 | 1 PM | 6 | 3% |
 | 1:30 PM | 1 | 0% |
 | 2 PM | 31 | 13% |
-| 3 PM | 126 | 55% |
+| 3 PM | 128 | 55% |
 | 3:30 PM | 1 | 0% |
-| 4 PM | 64 | 28% |
+| 4 PM | 64 | 27% |
 | 5 PM | 1 | 0% |
 
 ## What time is check-out at LA hotels?
 
-Of the 463 hotel websites we have read at least one detail from, 241 (52%) state a check-out time.
+Of the 464 hotel websites we have read at least one detail from, 242 (52%) state a check-out time.
 
 **Stated check-out times**
 
@@ -48,9 +48,9 @@ Of the 463 hotel websites we have read at least one detail from, 241 (52%) state
 | --- | ---: | ---: |
 | 10 AM | 6 | 2% |
 | 10:30 AM | 2 | 1% |
-| 11 AM | 196 | 81% |
+| 11 AM | 195 | 81% |
 | 11:30 AM | 3 | 1% |
-| 12 PM | 34 | 14% |
+| 12 PM | 36 | 15% |
 
 ## What do early check-in and late check-out cost?
 
@@ -77,7 +77,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 463 of those websites so far. A website our crawler opened but found no such detail on is not among the 463, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 

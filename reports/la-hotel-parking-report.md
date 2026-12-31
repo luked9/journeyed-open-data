@@ -2,35 +2,35 @@
 
 The LA Hotel Parking Report. Published 2026-10-03. Data checked December 2026.
 
-Of 217 hotels in the Los Angeles area that state a self-parking price on their own website, 157 say it is free. Where a price is charged, the median stated price is $30.
+Of 217 hotels in the Los Angeles area that state a self-parking price on their own website, 156 say it is free. Where a price is charged, the median stated price is $30.
 
-Sample: 217 hotels that state a self-parking price, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 217 hotels that state a self-parking price, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **72%** say self-parking is free (157 of 217 hotels that state a self-parking price)
-- **$30** median stated self-parking price where one is charged (50 hotels stating a price, from $10 to $85)
+- **72%** say self-parking is free (156 of 217 hotels that state a self-parking price)
+- **$30** median stated self-parking price where one is charged (51 hotels stating a price, from $10 to $85)
 - **$60.50** median stated valet price (33 hotels stating a valet price, from $25 to $85)
 - **8%** of all hotels state a self-parking price (217 of 2,602 hotels in the market)
 
 ## Key findings
 
 - Of the 2,602 hotels in the Los Angeles area, 217 (8%) state a self-parking price on their own website in a form software can read.
-- Of those 217, 157 (72%) say self-parking is free.
-- 50 hotels state a price for self-parking. The median is $30, the middle half runs from $22 to $40 and the full range is $10 to $85.
+- Of those 217, 156 (72%) say self-parking is free.
+- 51 hotels state a price for self-parking. The median is $30, the middle half runs from $22 to $40 and the full range is $10 to $85.
 - 33 hotels state a valet price. The median is $60.50 and the range is $25 to $85.
 - 10 hotels say parking costs money without stating the price.
 
 ## How many LA hotels say what parking costs?
 
-297 hotels say whether they have parking at all, and 290 of them say they do. Fewer go on to state the price: 217 hotels, or 47% of the 463 hotel websites we have read at least one detail from.
+298 hotels say whether they have parking at all, and 291 of them say they do. Fewer go on to state the price: 217 hotels, or 47% of the 464 hotel websites we have read at least one detail from.
 
-39 of the hotels we read say they have electric vehicle charging.
+40 of the hotels we read say they have electric vehicle charging.
 
 **What hotels that state a self-parking price say**
 
-- Free: 157 of 217 (72%)
-- A stated price: 50 of 217 (23%)
+- Free: 156 of 217 (72%)
+- A stated price: 51 of 217 (24%)
 - Paid, price not stated: 10 of 217 (5%)
 
 ## Where is hotel parking free, and where does it cost the most?
@@ -47,8 +47,8 @@ The split between free and paid parking depends on where the hotel is. The table
 | Hollywood | 11 | 5 of 11 (45%) | 6 | $21 |
 | Inglewood | 11 | 9 of 11 (82%) | 2 |  |
 | Santa Monica | 8 | 3 of 8 (38%) | 5 |  |
-| West Hollywood | 8 | 4 of 8 (50%) | 4 |  |
 | Glendale | 7 | 5 of 7 (71%) | 2 |  |
+| West Hollywood | 7 | 3 of 7 (43%) | 4 |  |
 | Costa Mesa | 5 | 5 of 5 (100%) | 0 |  |
 | Downtown Los Angeles | 5 | 1 of 5 (20%) | 4 |  |
 
@@ -77,7 +77,7 @@ Only values a person re-read on the hotel’s own page are named here.
 
 | Hotel | Area | Stated price | Source |
 | --- | --- | ---: | --- |
-| [1 Hotel](https://journeyed.org/hotel/1-hotel-west-hollywood-39a29d/) | West Hollywood | $75 | [Hotel page](https://www.1hotels.com/west-hollywood/policies) |
+| [1 Hotel](https://journeyed.org/hotel/1-hotel-west-hollywood-39a29d/) | West Hollywood | $75 | [Hotel page](https://www.1hotels.com/west-hollywood/faq) |
 | [Surf & Sand Laguna Beach](https://journeyed.org/hotel/surf-and-sand-laguna-beach-laguna-beach-d6f6b7/) | Laguna Beach | $75 | [Hotel page](https://www.surfandsandresort.com/faq) |
 | [Terranea Resort](https://journeyed.org/hotel/terranea-resort-rancho-palos-verdes-331a7a/) | Rancho Palos Verdes | $75 | [Hotel page](https://www.terranea.com/resort-policies) |
 | [The Ritz-Carlton, Laguna Niguel](https://journeyed.org/hotel/the-ritz-carlton-laguna-niguel-dana-point-c2bb3c/) | Dana Point | $75 | [Hotel page](https://www.ritzcarlton.com/en/hotels/snarz-the-ritz-carlton-laguna-niguel/overview/?scid=d2406702-e8ea-4b45-bb9b-69cddaaef03d) |
@@ -103,7 +103,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 463 of those websites so far. A website our crawler opened but found no such detail on is not among the 463, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 

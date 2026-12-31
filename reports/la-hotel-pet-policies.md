@@ -1,35 +1,35 @@
-# 42% of LA hotels that state a pet policy allow pets
+# 44% of LA hotels that state a pet policy allow pets
 
 Pet Policies Across LA Hotels. Published 2026-10-03. Data checked December 2026.
 
-Of 217 hotels in the Los Angeles area that state a pet policy on their own website, 92 allow pets, 101 do not, and 24 take service animals only. The median stated pet fee is $100.
+Of 210 hotels in the Los Angeles area that state a pet policy on their own website, 92 allow pets, 93 do not, and 25 take service animals only. The median stated pet fee is $100.
 
-Sample: 217 hotels that state a pet policy, out of 463 hotel websites with a detail read and 2,602 hotels in the market.
+Sample: 210 hotels that state a pet policy, out of 464 hotel websites with a detail read and 2,602 hotels in the market.
 
 ## Headline numbers
 
-- **42%** allow pets (92 of 217 hotels that state a pet policy)
-- **$100** median stated pet fee (51 hotels stating a fee, from $25 to $350)
-- **40 lb** median stated weight limit (39 hotels stating a limit)
-- **83%** of stated limits allow two pets per room (34 of 41 hotels stating a limit)
+- **44%** allow pets (92 of 210 hotels that state a pet policy)
+- **$100** median stated pet fee (53 hotels stating a fee, from $25 to $350)
+- **40 lb** median stated weight limit (40 hotels stating a limit)
+- **84%** of stated limits allow two pets per room (36 of 43 hotels stating a limit)
 
 ## Key findings
 
-- Of the 2,602 hotels in the Los Angeles area, 217 (8%) state a pet policy on their own website.
-- Of those 217, 92 (42%) allow pets, 101 (47%) do not, and 24 (11%) say service animals only.
-- 51 hotels state a pet fee. The median is $100, the middle half runs from $50 to $150 and the range is $25 to $350.
-- Of the 46 hotels that say how the fee is charged, 31 (67%) charge it once per stay and 15 charge it per night.
-- 39 hotels state a weight limit. The median is 40 pounds and the range is 15 to 100 pounds.
+- Of the 2,602 hotels in the Los Angeles area, 210 (8%) state a pet policy on their own website.
+- Of those 210, 92 (44%) allow pets, 93 (44%) do not, and 25 (12%) say service animals only.
+- 53 hotels state a pet fee. The median is $100, the middle half runs from $50 to $150 and the range is $25 to $350.
+- Of the 48 hotels that say how the fee is charged, 33 (69%) charge it once per stay and 15 charge it per night.
+- 40 hotels state a weight limit. The median is 40 pounds and the range is 15 to 100 pounds.
 
 ## How many LA hotels allow pets?
 
-Fewer than half of the hotel websites we could read state a pet policy: 217 of the 463 hotel websites we have read at least one detail from state one.
+Fewer than half of the hotel websites we could read state a pet policy: 210 of the 464 hotel websites we have read at least one detail from state one.
 
 **What hotels that state a pet policy say**
 
-- Pets allowed: 92 of 217 (42%)
-- No pets: 101 of 217 (47%)
-- Service animals only: 24 of 217 (11%)
+- Pets allowed: 92 of 210 (44%)
+- No pets: 93 of 210 (44%)
+- Service animals only: 25 of 210 (12%)
 
 ## Which areas have the most hotels that say pets are welcome?
 
@@ -40,9 +40,9 @@ Counts are of hotels that state a policy, so an area with few hotel websites rea
 | Area | Hotels stating a policy | Allow pets | No pets or service animals only |
 | --- | ---: | ---: | ---: |
 | Anaheim | 18 | 2 of 18 (11%) | 16 |
-| Santa Monica | 17 | 9 of 17 (53%) | 8 |
+| Santa Monica | 16 | 8 of 16 (50%) | 8 |
 | Downtown Los Angeles | 12 | 8 of 12 (67%) | 4 |
-| Hollywood | 11 | 4 of 11 (36%) | 7 |
+| Hollywood | 10 | 4 of 10 (40%) | 6 |
 | Long Beach | 9 | 5 of 9 (56%) | 4 |
 | West Hollywood | 9 | 8 of 9 (89%) | 1 |
 | Los Angeles (other areas) | 8 | 1 of 8 (13%) | 7 |
@@ -52,6 +52,7 @@ Counts are of hotels that state a policy, so an area with few hotel websites rea
 | Glendale | 6 | 1 of 6 (17%) | 5 |
 | Venice | 6 | 3 of 6 (50%) | 3 |
 | Hermosa Beach | 5 | 1 of 5 (20%) | 4 |
+| Koreatown | 5 | 3 of 5 (60%) | 2 |
 | Laguna Beach | 5 | 3 of 5 (60%) | 2 |
 | Newport Beach | 5 | 3 of 5 (60%) | 2 |
 
@@ -88,7 +89,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
 
-The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 463 of those websites so far. A website our crawler opened but found no such detail on is not among the 463, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
+The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
 A hotel is counted only when its website states the fact in plain text. Our crawler reads up to 12 pages per site and runs no JavaScript, so a fee that appears only inside a booking widget, an image or a PDF is not counted. A hotel that is not counted may still offer or charge the thing; it has not said so in a form we could read.
 
