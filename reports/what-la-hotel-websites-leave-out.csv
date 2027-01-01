@@ -1,6 +1,6 @@
 detail,fact_keys,hotels_stating,websites_with_a_detail_read,share_of_websites_with_a_detail_read,all_hotels,share_of_all_hotels
 Free Wi-Fi or a Wi-Fi fee,wifi.free,356,464,0.767,2602,0.137
-Whether there is parking,parking.available,298,464,0.642,2602,0.115
+Whether there is parking,parking.available,299,464,0.644,2602,0.115
 Check-out time,checkout.time,242,464,0.522,2602,0.093
 What parking costs,parking.fee valet.fee,241,464,0.519,2602,0.093
 Accessible rooms,accessibility.accessibleRooms,240,464,0.517,2602,0.092

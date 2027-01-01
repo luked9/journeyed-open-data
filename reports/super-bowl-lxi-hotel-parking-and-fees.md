@@ -1,6 +1,6 @@
 # 35 of 96 hotels within 3 miles of SoFi Stadium state a parking price on their own website
 
-Super Bowl LXI Hotel Parking and Fees Near SoFi Stadium. Published 2026-12-03. Data checked December 2026.
+Super Bowl LXI Hotel Parking and Fees Near SoFi Stadium. Published 2026-12-03. Data checked January 2027.
 
 Super Bowl LXI is at SoFi Stadium in Inglewood. Of 96 hotels within 3 miles of SoFi Stadium, 35 state what parking costs on their own website: 16 say self-parking is free and 17 state a self-parking price, from $15 to $85, with a median of $25. These are the hotels' stated daily prices, not event-night rates.
 
@@ -115,7 +115,7 @@ Also asked as: How much is hotel parking near SoFi Stadium for Super Bowl LXI? Â
 
 ## Cite this report
 
-Journeyed, "Super Bowl LXI Hotel Parking and Fees Near SoFi Stadium", data checked December 2026, https://journeyed.org/reports/super-bowl-lxi-hotel-parking-and-fees/
+Journeyed, "Super Bowl LXI Hotel Parking and Fees Near SoFi Stadium", data checked January 2027, https://journeyed.org/reports/super-bowl-lxi-hotel-parking-and-fees/
 
 The data is free to reuse under CC BY 4.0 with a credit and a link to this page.
 
@@ -136,7 +136,7 @@ The hotel table lists every hotel within 3 miles that states a parking price, in
 
 Most prices were read by our crawler. Some hotel brands' websites block crawlers; for those hotels a person opened the hotel's own page in a normal browser, saved what it states and recorded the date, and the hotel's page on this site marks those facts as read in a browser. A hotel website that is dead, parked, for sale, suspended or taken over by an unrelated site is not linked and counts as no working website.
 
-Every number on this page is computed from facts that Journeyed read on hotels' own websites, by our crawler within each site's robots.txt or, where a brand's site blocks crawlers, by a person in a normal browser, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
+Every number on this page is computed from facts that Journeyed read on hotels' own websites, by our crawler within each site's robots.txt or, where a brand's site blocks crawlers, by a person in a normal browser, between October 2026 and January 2027. Nothing comes from booking sites, review sites or guest reports.
 
 The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
@@ -158,7 +158,7 @@ Contact: hello@journeyed.org
 
 ---
 
-Last checked: December 2026
+Last checked: January 2027
 
 Canonical: https://journeyed.org/reports/super-bowl-lxi-hotel-parking-and-fees/
 

@@ -1,6 +1,6 @@
 # Of 464 LA hotel websites that state any detail of the stay, 52% say what parking costs and 7% mention a resort fee
 
-What LA Hotel Websites Leave Out. Published 2026-10-03. Data checked December 2026.
+What LA Hotel Websites Leave Out. Published 2026-10-03. Data checked January 2027.
 
 On the websites of 464 hotels in the Los Angeles area our crawler could read at least one detail of the stay. We checked each for 18 basic details: 52% state what parking costs, 45% state a pet policy and 7% say anything about a resort fee.
 
@@ -29,7 +29,7 @@ A low share does not mean hotels hide the detail on purpose. Many chain hotels k
 **Share of the 464 hotel websites with a detail read that state each one**
 
 - Free Wi-Fi or a Wi-Fi fee: 356 of 464 (77%)
-- Whether there is parking: 298 of 464 (64%)
+- Whether there is parking: 299 of 464 (64%)
 - Check-out time: 242 of 464 (52%)
 - What parking costs: 241 of 464 (52%)
 - Accessible rooms: 240 of 464 (52%)
@@ -56,7 +56,7 @@ Measured against all 2,602 hotels, including those with no website of their own 
 | Detail | Hotels stating it | Share of websites with a detail read | Share of all hotels |
 | --- | ---: | ---: | ---: |
 | Free Wi-Fi or a Wi-Fi fee | 356 | 77% | 14% |
-| Whether there is parking | 298 | 64% | 11% |
+| Whether there is parking | 299 | 64% | 11% |
 | Check-out time | 242 | 52% | 9% |
 | What parking costs | 241 | 52% | 9% |
 | Accessible rooms | 240 | 52% | 9% |
@@ -82,7 +82,7 @@ Video summary: https://www.youtube.com/watch?v=fMt7y3fe6as
 
 ## Cite this report
 
-Journeyed, "What LA Hotel Websites Leave Out", data checked December 2026, https://journeyed.org/reports/what-la-hotel-websites-leave-out/
+Journeyed, "What LA Hotel Websites Leave Out", data checked January 2027, https://journeyed.org/reports/what-la-hotel-websites-leave-out/
 
 The data is free to reuse under CC BY 4.0 with a credit and a link to this page.
 
@@ -93,7 +93,7 @@ Published by [Luke Davis](https://journeyed.org/about/#publisher).
 
 ## How we got these numbers
 
-Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and December 2026. Nothing comes from booking sites, review sites or guest reports.
+Every number on this page is computed from facts that Journeyed read on hotels' own websites, within each site's robots.txt, between October 2026 and January 2027. Nothing comes from booking sites, review sites or guest reports.
 
 The Los Angeles market on this site covers Los Angeles County and most of Orange County, from Malibu and Lancaster to Anaheim, Newport Beach and Laguna Beach, plus Avalon on Catalina Island. It has 2,602 hotels, motels, inns and hostels. 1,655 of them list their own website, and we have read at least one detail about the stay from 464 of those websites so far. A website our crawler opened but found no such detail on is not among the 464, so a share of "websites with a detail read" is higher than the share of all hotel websites would be.
 
@@ -111,7 +111,7 @@ Contact: hello@journeyed.org
 
 ---
 
-Last checked: December 2026
+Last checked: January 2027
 
 Canonical: https://journeyed.org/reports/what-la-hotel-websites-leave-out/
 
